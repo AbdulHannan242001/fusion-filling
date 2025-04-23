@@ -1,0 +1,188 @@
+"use client";
+import Image from "next/image";
+import React from "react";
+import steamy from "../../../public/assets/steamy.jpg";
+import nepali from "../../../public/assets/nepali.jpg";
+import tandoori from "../../../public/assets/tandoori.jpg";
+import cheesy from "../../../public/assets/cheesy.jpg";
+import periperi from "../../../public/assets/periperi.jpg";
+import panFried from "../../../public/assets/panFried.jpg";
+import tandooriFried from "../../../public/assets/tandooriFried.jpg";
+import cheesyFried from "../../../public/assets/cheesyFried.jpg";
+import periperiFried from "../../../public/assets/periperiFried.jpg";
+import buldakFried from "../../../public/assets/buldakFried.jpg";
+import menuBanner from "../../../public/assets/menuBanner.jpg";
+import { FaStar } from "react-icons/fa";
+
+const MenuOverview = () => {
+  const Card = ({ media, name, price, description, rating }) => {
+    return (
+      <div className="h-fit flex flex-row border justify-center items-center gap-[5px] border-primary py-[20px] px-[10px]">
+        <div className="w-[120px] h-[100px] rounded-full relative overflow-hidden">
+          <Image
+            src={media}
+            alt={name || "Menu item"}
+            className="object-cover h-[100%] w-[100%]"
+            height={120}
+            width={120}
+          />
+        </div>
+        <div className="w-full flex flex-col gap-[5px]">
+          <div className="flex flex-row justify-between items-center">
+            <h2 className="text-2xl font-jaini uppercase">{name}</h2>
+            <h2 className="text-2xl font-jaini uppercase text-primary">
+              RS {price}
+            </h2>
+          </div>
+          <p className="text-base font-light">{description}</p>
+          <div className="flex flex-row gap-[5px]">
+            {Array.from({ length: rating }).map((_, index) => (
+              <FaStar key={index} size={18} className="text-primary-dark" />
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  };
+
+  const steamed = [
+    {
+      media: steamy,
+      name: "Steamy dumplings",
+      price: 450,
+      description:
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+      rating: 5,
+    },
+    {
+      media: nepali,
+      name: "nepali dumplings",
+      price: 450,
+      description:
+        "Spicy and full of flavor — a favorite among those who like a little heat!",
+      rating: 5,
+    },
+    {
+      media: tandoori,
+      name: "tandoori dumplings",
+      price: 600,
+      description:
+        "Juicy dumplings with soft texture and mild tandoori spices — perfect for desi cravings.",
+      rating: 5,
+    },
+    {
+      media: cheesy,
+      name: "Cheesy dumplings",
+      price: 600,
+      description:
+        "Soft dumplings loaded with melted cheese — creamy and comforting in every bite.",
+      rating: 5,
+    },
+    {
+      media: periperi,
+      name: "Peri Peri dumplings",
+      price: 600,
+      description: "Tangy and fiery — for those who love a spicy kick.",
+      rating: 5,
+    },
+  ];
+
+  const fried = [
+    {
+      media: panFried,
+      name: "Pan dumplings",
+      price: 500,
+      description:
+        "Pan-fried for a crispy texture and juicy center. The perfect combo of crunch and softness.",
+      rating: 5,
+    },
+    {
+      media: tandooriFried,
+      name: "tandoori dumplings",
+      price: 650,
+      description:
+        "Golden crispy dumplings filled with bold tandoori flavor — a spicy street-style twist.",
+      rating: 5,
+    },
+    {
+      media: cheesyFried,
+      name: "Cheesy dumplings",
+      price: 650,
+      description:
+        "Our richest dumplings! Cheese-filled, fried golden-brown, and super indulgent.",
+      rating: 5,
+    },
+    {
+      media: periperiFried,
+      name: "Peri Peri dumplings",
+      price: 650,
+      description:
+        "Fried and tossed in our homemade peri peri sauce — spicy, crispy, and addictive.",
+      rating: 5,
+    },
+    {
+      media: buldakFried,
+      name: "buldak dumplings",
+      price: 850,
+      description:
+        "Our signature house special — bursting with flavor, spice, and love.",
+      rating: 5,
+    },
+  ];
+
+  return (
+    <main className="py-[60px] px-[30px] flex flex-col gap-[10px]">
+      <div className="w-full justify-center items-center flex flex-col">
+        <h1 className="text-8xl font-damion text-primary uppercase">
+          OUR MENU
+        </h1>
+        <p className="text-6xl font-jaini leading-none uppercase tracking-widest">
+          Explore the Flavors You Love
+        </p>
+      </div>
+      <div className="py-[30px] justify-between items-center flex flex-row gap-[30px] h-full">
+        <div className="w-4/12 h-full">
+          <h1 className="uppercase font-jaini text-4xl">steamed dumplings</h1>
+          <div>
+            {steamed.map((item, index) => (
+              <Card
+                key={index}
+                media={item.media}
+                name={item.name}
+                price={item.price}
+                description={item.description}
+                rating={item.rating}
+              />
+            ))}
+          </div>
+        </div>
+        <div className="w-3/12 h-full rounded-full border-2 border-primary relative overflow-hidden">
+          <Image
+            src={menuBanner}
+            alt="dumpling"
+            width={500}
+            height={500}
+            className="w-full h-full object-cover"
+          />
+        </div>
+        <div className="w-4/12 h-full">
+          <h1 className="uppercase font-jaini text-4xl">fried dumplings</h1>
+          <div className="">
+            {fried.map((item, index) => (
+              <Card
+                key={index}
+                media={item.media}
+                name={item.name}
+                price={item.price}
+                description={item.description}
+                rating={item.rating}
+              />
+            ))}
+          </div>
+        </div>
+      </div>
+    </main>
+  );
+};
+
+export default MenuOverview;

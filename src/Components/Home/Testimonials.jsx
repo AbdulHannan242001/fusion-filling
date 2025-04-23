@@ -1,0 +1,26 @@
+"use client";
+import Image from "next/image";
+import React from "react";
+import testimonials from "../../../public/assets/testimonials.jpg";
+import Slider from "@/globalComponents/Slider";
+
+const Testimonials = () => {
+  return (
+    <main className="relative">
+      <Image src={testimonials} alt="testimonials" width={1920} height={1080} />
+      <div className="absolute top-0 left-0 right-0 bottom-0 bg-zinc-950/80 flex flex-col items-center justify-center px-[30px] py-[60px]">
+        <div className="flex flex-col text-center">
+          <h3 className="uppercase text-primary font-damion text-4xl">
+            testimonials
+          </h3>
+          <h1 className="text-6xl uppercase tracking-widest font-jaini font-semibold text-white">
+            Words from customers
+          </h1>
+        </div>
+        <Slider />
+      </div>
+    </main>
+  );
+};
+
+export default Testimonials;
