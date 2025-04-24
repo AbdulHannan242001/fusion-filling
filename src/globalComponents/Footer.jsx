@@ -13,15 +13,15 @@ import Link from "next/link";
 const Footer = () => {
   return (
     <main className="bg-background px-[30px] flex flex-col">
-      <div className="border-b border-primary-dark flex flex-row pb-[30px] pt-[10px]">
-        <div className="w-4/12 flex flex-col gap-[10px]">
+      <div className="border-b border-primary-dark flex flex-col md:flex-row pb-[30px] pt-[10px]">
+        <div className="w-full md:w-4/12 flex flex-col gap-[10px]">
           <Image src={logo} alt="logo" width={150} height={150} />
           <p className="font-inter font-light text-sm max-w-[350px] leading-normal">
             Home-style dumplings made with love, fresh ingredients, and bold
             flavors — straight from our kitchen to yours!
           </p>
         </div>
-        <div className="w-8/12 flex flex-row justify-between items-start pt-[20px]">
+        <div className="w-full md:w-8/12 flex flex-col md:flex-row justify-between items-start gap-[30px] pt-[20px]">
           <div className="w-fit flex flex-col gap-[10px]">
             <h3 className="text-2xl text-primary font-jaini uppercase">
               Follow Us On

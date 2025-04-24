@@ -7,7 +7,7 @@ import Button from "@/globalComponents/Button";
 
 const AboutCTA = () => {
   return (
-    <main className="relative min-h-screen w-full">
+    <main className="relative min-h-[70dvh] md:min-h-screen w-full">
       <Image
         src={aboutCTA}
         alt="Fusion Filling Banner"
@@ -15,12 +15,12 @@ const AboutCTA = () => {
         className="object-cover"
         priority
       />
-      <div className="absolute inset-0 flex items-center justify-start bg-gradient-to-r from-black to-black/20">
-        <div className="flex flex-col gap-[20px] py-[60px] px-[30px]">
-          <h3 className="font-damion text-4xl text-primary text-italic uppercase tracking-widest">
+      <div className="absolute inset-0 flex items-center justify-start bg-black/70 md:bg-gradient-to-r from-black to-black/20">
+        <div className="flex flex-col gap-[10px] md:gap-[20px] py-[30px] md:py-[60px] px-[10px] md:px-[30px]">
+          <h3 className="font-damion text-2xl md:text-4xl text-primary text-italic uppercase tracking-widest">
             About Fusion Fillings
           </h3>
-          <h1 className="text-6xl font-jaini text-white uppercase tracking-widest">
+          <h1 className="text-4xl md:text-6xl font-jaini text-white uppercase tracking-widest">
             More Than Just Dumplings
           </h1>
           <p className="text-sm max-w-3xl">

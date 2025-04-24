@@ -7,7 +7,7 @@ import Button from "@/globalComponents/Button";
 
 const Banner = () => {
   return (
-    <main className="relative min-h-screen w-full mt-[30px]">
+    <main className="relative min-h-[70dvh] md:min-h-screen w-full md:mt-[30px]">
       <Image
         src={bannerHome}
         alt="Fusion Filling Banner"
@@ -20,7 +20,7 @@ const Banner = () => {
           <h1 className="text-4xl md:text-8xl text-primary font-jaini uppercase">
             Delicious Dumplings, Full of Flavor
           </h1>
-          <p className="text-lg max-w-lg">
+          <p className="text-sm md:text-lg max-w-lg">
             Welcome to Fusion Fillings — where every dumpling is made fresh with
             love and great ingredients. Taste the perfect mix of tradition and
             creativity in every bite.

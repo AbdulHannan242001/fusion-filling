@@ -7,7 +7,7 @@ import Button from "@/globalComponents/Button";
 
 const Banner = () => {
   return (
-    <main className="relative min-h-screen w-full mt-[30px]">
+    <main className="relative min-h-[70dvh] md:min-h-screen w-full mt-[30px]">
       <Image
         src={menuHero}
         alt="Fusion Filling Banner"

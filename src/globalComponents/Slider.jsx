@@ -62,7 +62,7 @@ const Slider = () => {
   ];
 
   return (
-    <main className="max-w-[calc(100%-30px)] mx-auto">
+    <main className="max-w-[calc(100%-10px)] md:max-w-[calc(100%-30px)] mx-auto">
       <section className="flex flex-col justify-center">
         <div className="relative w-full">
             <button
@@ -107,9 +107,9 @@ const Slider = () => {
               {testimonials.length > 0 &&
                 testimonials.map((data, index) => (
                   <SwiperSlide key={index}>
-                    <div className="w-full h-fit py-[60px] flex flex-col max-w-3xl mx-auto gap-[20px] justify-center items-center cursor-grab">
-                      <p className="text-3xl font-bold">{data.name}</p>
-                      <p className="text-center leading-relaxed">
+                    <div className="w-full h-fit py-[30px] md:py-[60px] flex flex-col max-w-3xl mx-auto gap-[20px] justify-center items-center cursor-grab">
+                      <p className="text-xl md:text-3xl font-bold">{data.name}</p>
+                      <p className="text-xs md:text-base text-center leading-relaxed">
                         {data.description}
                       </p>
                     </div>

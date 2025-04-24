@@ -26,7 +26,7 @@ const ItemCard = ({ media, name, price, description }) => {
   };
 
   return (
-    <div className="max-w-[340px] min-h-[500px] flex flex-col bg-foreground shadow-black shadow-lg">
+    <div className="w-full min-w-[280px] max-w-full md:max-w-[310px] min-h-[500px] flex flex-col bg-foreground shadow-black shadow-lg">
       <div className="relative h-3/5 w-full">
         <Image
           src={media}
@@ -40,12 +40,12 @@ const ItemCard = ({ media, name, price, description }) => {
           <TbHeart size={20} />
         </div>
         <div className="flex flex-row items-center justify-between">
-          <h2 className="text-2xl font-jaini uppercase">{name}</h2>
-          <h2 className="text-2xl font-jaini uppercase text-primary">
+          <h2 className="text-lg md:text-2xl font-jaini uppercase">{name}</h2>
+          <h2 className="text-lg md:text-2xl font-jaini uppercase text-primary">
             RS {price}
           </h2>
         </div>
-        <p className="text-base font-light leading-tight">{description}</p>
+        <p className="text-xs md:text-base font-light leading-tight">{description}</p>
         <div className="mt-auto">
           {!itemInCart ? (
             <button

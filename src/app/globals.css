@@ -32,3 +32,30 @@ body {
   color: #e4e4e4;
   font-family: "Inter", sans-serif;
 }
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 2px;
+  height: 2px;
+  background-color: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--primary);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-corner {
+  background-color: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-button {
+  background-color: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track-piece {
+  background-color: transparent;
+} 
