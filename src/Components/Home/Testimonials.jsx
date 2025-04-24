@@ -13,7 +13,7 @@ const Testimonials = () => {
           <h3 className="uppercase text-primary font-damion text-4xl">
             testimonials
           </h3>
-          <h1 className="text-6xl uppercase tracking-widest font-jaini font-semibold text-white">
+          <h1 className="text-6xl uppercase tracking-widest font-jaini text-white">
             Words from customers
           </h1>
         </div>

@@ -13,6 +13,7 @@ import periperiFried from "../../../public/assets/periperiFried.jpg";
 import buldakFried from "../../../public/assets/buldakFried.jpg";
 import menuBanner from "../../../public/assets/menuBanner.jpg";
 import { FaStar } from "react-icons/fa";
+import Button from "@/globalComponents/Button";
 
 const MenuOverview = () => {
   const Card = ({ media, name, price, description, rating }) => {
@@ -180,6 +181,9 @@ const MenuOverview = () => {
             ))}
           </div>
         </div>
+      </div>
+      <div className="w-fit mx-auto pt-[60px]">
+        <Button text={"See full menu"} href={"/menu"} />
       </div>
     </main>
   );

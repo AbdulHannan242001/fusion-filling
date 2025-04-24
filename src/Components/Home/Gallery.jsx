@@ -21,7 +21,7 @@ const Gallery = () => {
               but full of flavor. Served with a delicious dipping sauce.
             </p>
             <div className="w-fit">
-              <Button text="Order Now" onClick={() => {}} />
+              <Button text="Order Now" href={"/menu"} />
             </div>
           </div>
         </div>
@@ -43,7 +43,7 @@ const Gallery = () => {
               A dream for cheese lovers! Gooey melted cheese combined with a
               tasty filling, wrapped in a golden dumpling shell.
             </p>
-            <Button text="Order Now" onClick={() => {}} />
+            <Button text="Order Now" href={"/menu"} />
           </div>
           <div className="w-4/12 h-full relative">
             <Image
@@ -63,7 +63,7 @@ const Gallery = () => {
               tender meat and marinated in homemade tandoori masala for a bold
               desi kick in every bite.
             </p>
-            <Button text="Order Now" onClick={() => {}} />
+            <Button text="Order Now" href={"/menu"} />
           </div>
         </div>
         <div className="flex flex-row h-[60dvh]">
@@ -84,7 +84,7 @@ const Gallery = () => {
               Inspired by street food from Nepal. They’re spicy, bold, and have
               a unique flavor you won’t find anywhere else.
             </p>
-            <Button text="Order Now" onClick={() => {}} />
+            <Button text="Order Now" href={"/menu"} />
           </div>
           <div className="w-4/12 h-full relative">
             <Image

@@ -1,8 +1,14 @@
 import React from "react";
 import logo from "../../public/assets/logo.png";
 import { FaFacebook } from "react-icons/fa";
-import { TbBrandWhatsappFilled, TbBrandInstagram, TbPhoneFilled, TbMail   } from "react-icons/tb";
+import {
+  TbBrandWhatsappFilled,
+  TbBrandInstagram,
+  TbPhoneFilled,
+  TbMail,
+} from "react-icons/tb";
 import Image from "next/image";
+import Link from "next/link";
 
 const Footer = () => {
   return (
@@ -31,10 +37,15 @@ const Footer = () => {
               Quick Links
             </h3>
             <ul className="list-disc text-sm ml-5">
-              <li className="">Home</li>
-              <li className="">Menu</li>
-              <li className="">About Us</li>
-              <li className="">Cart</li>
+              <li className="">
+                <Link href="/">Home</Link>
+              </li>
+              <li className="">
+                <Link href="/menu">Menu</Link>
+              </li>
+              <li className="">
+                <Link href="/about">About</Link>
+              </li>
             </ul>
           </div>
           <div className="w-fit flex flex-col gap-[10px]">
@@ -43,11 +54,19 @@ const Footer = () => {
             </h3>
             <div className="text-sm flex flex-col gap-[5px] ">
               <p className="flex flex-row gap-[10px]">
-                <span> <TbPhoneFilled size={20}/> </span>+92 370 8259 370
+                <span>
+                  {" "}
+                  <TbPhoneFilled size={20} />{" "}
+                </span>
+                +92 370 8259 370
               </p>
               <p className="flex flex-row gap-[10px]">
                 {" "}
-                <span> <TbMail size={20}/> </span>fusionfillings@gmail.com
+                <span>
+                  {" "}
+                  <TbMail size={20} />{" "}
+                </span>
+                fusionfillings@gmail.com
               </p>
             </div>
           </div>

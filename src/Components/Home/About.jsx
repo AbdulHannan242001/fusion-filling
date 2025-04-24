@@ -20,7 +20,7 @@ const About = () => {
             className="-mt-[80px]"
           />
           <div className="flex flex-col pt-[20px] gap-[20px]">
-            <h1 className="text-4xl font-jaini font-semibold text-primary uppercase">
+            <h1 className="text-4xl font-jaini text-primary uppercase">
               Authentic Taste
             </h1>
             <p className="leading-normal max-w-[440px] font-light">
@@ -39,7 +39,7 @@ const About = () => {
             className="-mt-[80px]"
           />
           <div className="flex flex-col pt-[20px] gap-[20px]">
-            <h1 className="text-4xl font-jaini font-semibold text-primary uppercase">
+            <h1 className="text-4xl font-jaini text-primary uppercase">
               Premium ingredients
             </h1>
             <p className="leading-normal max-w-[440px] font-light">
@@ -58,7 +58,7 @@ const About = () => {
             className="-mt-[80px]"
           />
           <div className="flex flex-col pt-[20px] gap-[20px]">
-            <h1 className="text-4xl font-jaini font-semibold text-primary uppercase">
+            <h1 className="text-4xl font-jaini text-primary uppercase">
               creative menu
             </h1>
             <p className="leading-normal max-w-[440px] font-light">

@@ -1,21 +1,26 @@
 import Navbar from "@/globalComponents/Navbar";
 import "./globals.css";
 import Footer from "@/globalComponents/Footer";
+import Cart from "@/globalComponents/Cart";
+import { CartProvider } from "@/context/CartContext";
 
 export const metadata = {
   title: "Fusion Fillings - Delicious Momos, Home Kitchen",
-  description: "Home-based kitchen in Pakistan delivering fresh, flavorful momos like Steamy, Tandoori, and Peri Peri.",
+  description: "Home-based kitchen in Pakistan delivering fresh, flavorful momos.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`antialiased relative`}>
-        <div className="fixed top-0 left-0 right-0 z-50">
-          <Navbar />
-        </div>
-        {children}
-        <Footer />
+      <body className="antialiased">
+        <CartProvider>
+          <Cart />
+          <div className="fixed top-0 left-0 right-0 z-50">
+            <Navbar />
+          </div>
+          {children}
+          <Footer />
+        </CartProvider>
       </body>
     </html>
   );

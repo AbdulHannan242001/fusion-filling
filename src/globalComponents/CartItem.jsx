@@ -1,0 +1,48 @@
+import Image from "next/image";
+import React from "react";
+import { useCart } from "@/context/CartContext";
+
+const CartItem = ({ media, name, price, description, quantity }) => {
+  const { updateQuantity, removeFromCart } = useCart();
+
+  return (
+    <div className="w-full bg-background p-1 rounded flex flex-row justify-center items-center gap-[10px] mb-2">
+      <div className="relative h-[100px] w-[100px]">
+        <Image
+          src={media}
+          alt={name}
+          className="object-cover h-full w-full rounded"
+        />
+      </div>
+      <div className="flex flex-col gap-[10px] flex-1">
+        <div className="flex flex-row items-center justify-between">
+          <p className="font-jaini text-2xl">{name}</p>
+          <p className="font-jaini text-2xl text-primary">Rs {price * quantity}</p>
+        </div>
+        <p className="text-xs font-light">{description}</p>
+        <div className="flex flex-row justify-center items-center border border-primary rounded w-fit ml-auto">
+          <button
+            onClick={() => updateQuantity(name, quantity - 1)}
+            className="bg-primary text-white px-[10px]"
+          >
+            -
+          </button>
+          <input
+            type="number"
+            value={quantity}
+            onChange={(e) => updateQuantity(name, Number(e.target.value))}
+            className="max-w-[60px] text-center text-white bg-transparent border-none ring-0 text-xs"
+          />
+          <button
+            onClick={() => updateQuantity(name, quantity + 1)}
+            className="bg-primary text-white px-[10px]"
+          >
+            +
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default CartItem;

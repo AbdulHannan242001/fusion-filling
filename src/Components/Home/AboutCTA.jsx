@@ -20,7 +20,7 @@ const AboutCTA = () => {
           <h3 className="font-damion text-4xl text-primary text-italic uppercase tracking-widest">
             About Fusion Fillings
           </h3>
-          <h1 className="text-6xl font-jaini font-semibold text-white uppercase tracking-widest">
+          <h1 className="text-6xl font-jaini text-white uppercase tracking-widest">
             More Than Just Dumplings
           </h1>
           <p className="text-sm max-w-3xl">
@@ -34,7 +34,7 @@ const AboutCTA = () => {
             choosing homemade over ordinary.
           </p>
           <div className="w-fit">
-            <Button text={"More"} onClick={() => {}} />
+            <Button text={"More"} href={"/about"} />
           </div>
         </div>
       </div>

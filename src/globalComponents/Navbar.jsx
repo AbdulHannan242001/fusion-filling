@@ -1,11 +1,16 @@
+"use client";
+
 import Image from "next/image";
 import React from "react";
 import logo from "../../public/assets/logo.png";
 import { FaFacebook } from "react-icons/fa";
-import { TbBrandWhatsappFilled, TbBrandInstagram, TbPhoneFilled, TbMail   } from "react-icons/tb";
+import { TbBrandWhatsappFilled, TbBrandInstagram, TbPhoneFilled, TbMail, TbShoppingCart } from "react-icons/tb";
 import Link from "next/link";
+import { useCart } from "@/context/CartContext";
 
 const Navbar = () => {
+  const { setIsCartOpen, cartItems } = useCart();
+
   return (
     <main className="h-auto w-full bg-primary/10 backdrop-blur-sm">
       <div className="w-full bg-foreground flex justify-between items-center px-[30px] py-1">
@@ -36,7 +41,15 @@ const Navbar = () => {
           <Image src={logo} alt="logo" width={100} height={100} />
         </div>
         <Link href="/about" className="font-jaini text-2xl">About Us</Link>
-        <Link href="/cart" className="font-jaini text-2xl">Cart</Link>
+        <button
+          onClick={() => setIsCartOpen(true)}
+          className="cursor-pointer relative"
+        >
+          <TbShoppingCart size={32} />
+          {cartItems.length > 0 && (
+              <span className="absolute -top-1 -right-1 h-3 w-3 bg-red-500 rounded-full" />
+            )}
+        </button>
       </div>
     </main>
   );

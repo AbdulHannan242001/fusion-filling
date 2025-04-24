@@ -17,7 +17,7 @@ const Banner = () => {
       />
       <div className="absolute inset-0 flex items-center justify-center bg-black/20">
         <div className="text-center gap-[25px] text-white flex flex-col justify-center items-center">
-          <h1 className="text-4xl font-bold md:text-8xl text-primary font-jaini uppercase">
+          <h1 className="text-4xl md:text-8xl text-primary font-jaini uppercase">
             Delicious Dumplings, Full of Flavor
           </h1>
           <p className="text-lg max-w-lg">
@@ -26,7 +26,7 @@ const Banner = () => {
             creativity in every bite.
           </p>
           <div className="mt-[5px]">
-            <Button text="Order Now" onClick={() => {}} />
+            <Button text="Order Now" href={"/menu"} />
           </div>
         </div>
       </div>

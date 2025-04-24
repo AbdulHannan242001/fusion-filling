@@ -1,13 +1,205 @@
 import React from "react";
-
+import steamy from "../../../public/assets/steamy.jpg";
+import nepali from "../../../public/assets/nepali.jpg";
+import tandoori from "../../../public/assets/tandoori.jpg";
+import cheesy from "../../../public/assets/cheesy.jpg";
+import periperi from "../../../public/assets/periperi.jpg";
+import buldak from "../../../public/assets/buldak.jpg";
+import panFried from "../../../public/assets/panFried.jpg";
+import tandooriFried from "../../../public/assets/tandooriFried.jpg";
+import cheesyFried from "../../../public/assets/cheesyFried.jpg";
+import periperiFried from "../../../public/assets/periperiFried.jpg";
+import buldakFried from "../../../public/assets/buldakFried.jpg";
+import box9 from "../../../public/assets/box9.jpg";
+import box12 from "../../../public/assets/box12.jpg";
+import red from "../../../public/assets/red.jpg";
+import soy from "../../../public/assets/soy.jpg";
+import chilli from "../../../public/assets/chilli.jpg";
+import ItemCard from "./ItemCard";
+        
 const List = () => {
+  const steamed = [
+    {
+      media: steamy,
+      name: "Steamy dumplings",
+      price: 450,
+      description:
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+    },
+    {
+      media: nepali,
+      name: "nepali dumplings",
+      price: 450,
+      description:
+        "Spicy and full of flavor — a favorite among those who like a little heat!",
+    },
+    {
+      media: tandoori,
+      name: "tandoori dumplings",
+      price: 600,
+      description:
+        "Juicy dumplings with soft texture and mild tandoori spices — perfect for desi cravings.",
+    },
+    {
+      media: cheesy,
+      name: "Cheesy dumplings",
+      price: 600,
+      description:
+        "Soft dumplings loaded with melted cheese — creamy and comforting in every bite.",
+    },
+    {
+      media: periperi,
+      name: "Peri Peri dumplings",
+      price: 600,
+      description: "Tangy and fiery — for those who love a spicy kick.",
+    },
+    {
+      media: buldak,
+      name: "buldak dumplings",
+      price: 650,
+      description: "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+    },
+  ];
+
+  const fried = [
+    {
+      media: panFried,
+      name: "Pan dumplings",
+      price: 500,
+      description:
+        "Pan-fried for a crispy texture and juicy center. The perfect combo of crunch and softness.",
+    },
+    {
+      media: tandooriFried,
+      name: "tandoori dumplings",
+      price: 650,
+      description:
+        "Golden crispy dumplings filled with bold tandoori flavor — a spicy street-style twist.",
+    },
+    {
+      media: cheesyFried,
+      name: "Cheesy dumplings",
+      price: 650,
+      description:
+        "Our richest dumplings! Cheese-filled, fried golden-brown, and super indulgent.",
+    },
+    {
+      media: periperiFried,
+      name: "Peri Peri dumplings",
+      price: 650,
+      description:
+        "Fried and tossed in our homemade peri peri sauce — spicy, crispy, and addictive.",
+    },
+    {
+      media: buldakFried,
+      name: "buldak dumplings",
+      price: 850,
+      description:
+        "Our signature house special — bursting with flavor, spice, and love.",
+    },
+  ];
+
+  const box = [
+    {
+      media: box9,
+      name: "9 piece dumplings",
+      price: 870,
+      description:
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+    },
+    {
+      media: box12,
+      name: "12 piece dumplings",
+      price: 1200,
+      description:
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+    },
+  ];
+
+  const dipSauce = [
+    {
+      media: red,
+      name: "red signature",
+      price: 50,
+      description:
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+    },
+    {
+      media: soy,
+      name: "Soy Dip",
+      price: 50,
+      description:
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+    },
+    {
+      media: chilli,
+      name: "chilli oil",
+      price: 50,
+      description:
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+    },
+  ];
+
   return (
-    <main className="py-[60px] px-[30px] flex flex-col gap-[30px]">
+    <main className="py-[60px] px-[30px] flex flex-col gap-[60px]">
       <h2 className="text-6xl font-jaini uppercase text-center">
         Craving something delicious? Try one of our favorites!
       </h2>
-      <div>
-        <div className="flex flex-row flex-wrap gap-[30px]"></div>
+      <div className="flex flex-col gap-[10px]">
+        <h1 className="uppercase font-jaini text-4xl">steamed dumplings</h1>
+        <div className="flex flex-row flex-wrap gap-[30px]">
+          {steamed.map((item, index) => (
+            <ItemCard
+              key={index}
+              media={item.media}
+              name={item.name}
+              price={item.price}
+              description={item.description}
+            />
+          ))}
+        </div>
+      </div>
+      <div className="flex flex-col gap-[10px]">
+        <h1 className="uppercase font-jaini text-4xl">fried dumplings</h1>
+        <div className="flex flex-row flex-wrap gap-[30px]">
+          {fried.map((item, index) => (
+            <ItemCard
+              key={index}
+              media={item.media}
+              name={item.name}
+              price={item.price}
+              description={item.description}
+            />
+          ))}
+        </div>
+      </div>
+      <div className="flex flex-col gap-[10px]">
+        <h1 className="uppercase font-jaini text-4xl">Box of flavors</h1>
+        <div className="flex flex-row flex-wrap gap-[30px]">
+          {box.map((item, index) => (
+            <ItemCard
+              key={index}
+              media={item.media}
+              name={item.name}
+              price={item.price}
+              description={item.description}
+            />
+          ))}
+        </div>
+      </div>
+      <div className="flex flex-col gap-[10px]">
+        <h1 className="uppercase font-jaini text-4xl">Dip Sauce</h1>
+        <div className="flex flex-row flex-wrap gap-[30px]">
+          {dipSauce.map((item, index) => (
+            <ItemCard
+              key={index}
+              media={item.media}
+              name={item.name}
+              price={item.price}
+              description={item.description}
+            />
+          ))}
+        </div>
       </div>
     </main>
   );

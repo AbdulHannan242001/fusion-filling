@@ -1,9 +1,86 @@
-import React from 'react'
+"use client";
 
-const ItemCard = () => {
+import Image from "next/image";
+import React, { useState } from "react";
+import { TbHeart, TbShoppingCart } from "react-icons/tb";
+import { useCart } from "@/context/CartContext";
+
+const ItemCard = ({ media, name, price, description }) => {
+  const { cartItems, addToCart, updateQuantity } = useCart();
+  const itemInCart = cartItems.find((item) => item.name === name);
+  const [quantity, setQuantity] = useState(
+    itemInCart ? itemInCart.quantity : 1
+  );
+
+  const handleAddToCart = () => {
+    const initialQuantity = 1;
+    setQuantity(initialQuantity);
+    addToCart({ media, name, price, description }, initialQuantity);
+  };
+
+  const handleQuantityChange = (newQuantity) => {
+    setQuantity(newQuantity);
+    if (itemInCart) {
+      updateQuantity(name, newQuantity);
+    }
+  };
+
   return (
-    <div>ItemCard</div>
-  )
-}
+    <div className="max-w-[340px] min-h-[500px] flex flex-col bg-foreground shadow-black shadow-lg">
+      <div className="relative h-3/5 w-full">
+        <Image
+          src={media}
+          alt={name}
+          fill
+          className="object-center object-cover"
+        />
+      </div>
+      <div className="h-2/5 flex flex-col w-full px-[15px] pb-[15px] gap-[10px]">
+        <div className="w-full flex flex-row items-center justify-end py-[5px]">
+          <TbHeart size={20} />
+        </div>
+        <div className="flex flex-row items-center justify-between">
+          <h2 className="text-2xl font-jaini uppercase">{name}</h2>
+          <h2 className="text-2xl font-jaini uppercase text-primary">
+            RS {price}
+          </h2>
+        </div>
+        <p className="text-base font-light leading-tight">{description}</p>
+        <div className="mt-auto">
+          {!itemInCart ? (
+            <button
+              onClick={handleAddToCart}
+              className="cursor-pointer w-full flex flex-row gap-2 items-center justify-center bg-primary hover:bg-primary-dark text-white font-jaini py-[5px] rounded"
+            >
+              Add to cart
+              <TbShoppingCart size={20} />
+            </button>
+          ) : (
+            <div className="flex flex-row justify-center items-center border border-primary rounded">
+              <button
+                onClick={() => handleQuantityChange(quantity - 1)}
+                className="cursor-pointer bg-primary text-white px-[15px] py-[5px]"
+              >
+                -
+              </button>
+              <input
+                type="number"
+                value={quantity}
+                onChange={(e) => handleQuantityChange(Number(e.target.value))}
+                className="w-full text-center text-white bg-transparent p-[5px] border-none ring-0"
+              />
+              <button
+                onClick={() => handleQuantityChange(quantity + 1)}
+                className="cursor-pointer bg-primary text-white px-[15px] py-[5px]"
+              >
+                +
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
 
-export default ItemCard
+export default ItemCard;
