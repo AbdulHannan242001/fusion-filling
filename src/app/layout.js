@@ -7,6 +7,9 @@ import { CartProvider } from "@/context/CartContext";
 export const metadata = {
   title: "Fusion Fillings - Delicious Momos, Home Kitchen",
   description: "Home-based kitchen in Pakistan delivering fresh, flavorful momos.",
+  icons: {
+    icon: "/favicon.ico",
+  }
 };
 
 export default function RootLayout({ children }) {
