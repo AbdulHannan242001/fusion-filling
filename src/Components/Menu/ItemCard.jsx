@@ -65,9 +65,10 @@ const ItemCard = ({ media, name, price, description }) => {
               </button>
               <input
                 type="number"
-                value={quantity}
+                value={cartItems.find((item) => item.name === name).quantity}
+                disabled
                 onChange={(e) => handleQuantityChange(Number(e.target.value))}
-                className="w-full text-center text-white bg-transparent p-[5px] border-none ring-0"
+                className="w-full text-center text-white bg-transparent p-[5px] border-none ring-0 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
               />
               <button
                 onClick={() => handleQuantityChange(quantity + 1)}
