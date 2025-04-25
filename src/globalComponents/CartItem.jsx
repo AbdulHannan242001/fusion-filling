@@ -3,8 +3,8 @@ import React from "react";
 import { useCart } from "@/context/CartContext";
 
 const CartItem = ({ media, name, price, description, quantity }) => {
-  const { updateQuantity, removeFromCart } = useCart();
-
+  const { updateQuantity } = useCart();
+  
   return (
     <div className="w-full bg-background p-1 rounded flex flex-row justify-center items-center gap-[10px] mb-2">
       <div className="hidden md:block relative h-[100px] w-[100px]">
@@ -31,7 +31,8 @@ const CartItem = ({ media, name, price, description, quantity }) => {
             type="number"
             value={quantity}
             onChange={(e) => updateQuantity(name, Number(e.target.value))}
-            className="max-w-[60px] text-center text-white bg-transparent border-none ring-0 text-xs"
+            disabled
+            className="max-w-[60px] text-center text-white bg-transparent border-none ring-0 text-xs [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
           />
           <button
             onClick={() => updateQuantity(name, quantity + 1)}
