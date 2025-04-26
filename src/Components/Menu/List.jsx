@@ -7,7 +7,7 @@ import periperi from "../../../public/assets/periperi.jpg";
 import buldak from "../../../public/assets/buldak.jpg";
 import panFried from "../../../public/assets/panFried.jpg";
 import tandooriFried from "../../../public/assets/tandooriFried.jpg";
-import cheesyFried from "../../../public/assets/cheesyDumpling.jpeg";
+import cheesyFried from "../../../public/assets/cheesyDumplings.jpeg";
 import periperiFried from "../../../public/assets/periperiFried.jpg";
 import buldakFried from "../../../public/assets/buldakFried.jpg";
 import box9 from "../../../public/assets/box9.jpg";

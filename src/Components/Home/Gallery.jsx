@@ -35,7 +35,7 @@ const Gallery = () => {
       </div>
       <div className="w-full md:w-7/12 flex flex-row  md:h-[120dvh]">
         <div className="flex flex-col md:flex-row h-auto">
-          <div className="md:w-4/12 w-full">
+          <div className="md:w-4/12 flex flex-col-reverse md:flex-col w-full">
             <div className="w-full h-full flex flex-col items-center justify-center bg-foreground py-[30px] md:h-[60dvh]">
               <h2 className="text-2xl md:text-4xl uppercase font-jaini mb-[20px]">
                 cheesy dumplings
@@ -56,7 +56,7 @@ const Gallery = () => {
               />
             </div>
           </div>
-          <div className="md:w-4/12 w-full">
+          <div className="md:w-4/12 flex flex-col w-full">
             <div className="w-full min-h-[300px] h-full relative md:h-[60dvh]">
               <Image
                 src={tandooriDumplings}
@@ -78,7 +78,7 @@ const Gallery = () => {
               <Button text="Order Now" href={"/menu"} />
             </div>
           </div>
-          <div className="md:w-4/12 w-full">
+          <div className="md:w-4/12 flex flex-col-reverse md:flex-col w-full">
             <div className="w-full h-full flex flex-col items-center justify-center bg-foreground py-[30px] md:h-[60dvh]">
               <h2 className="text-2xl md:text-4xl uppercase font-jaini mb-[20px]">
                 nepali dumplings
