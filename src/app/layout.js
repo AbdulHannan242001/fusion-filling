@@ -3,6 +3,7 @@ import "./globals.css";
 import Footer from "@/globalComponents/Footer";
 import Cart from "@/globalComponents/Cart";
 import { CartProvider } from "@/context/CartContext";
+import FirstVisitModal from "./FirstVisitModal";
 
 export const metadata = {
   title: "Fusion Fillings - Delicious Momos, Home Kitchen",
@@ -23,6 +24,7 @@ export default function RootLayout({ children }) {
           </div>
           {children}
           <Footer />
+          <FirstVisitModal />
         </CartProvider>
       </body>
     </html>

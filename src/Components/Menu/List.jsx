@@ -2,12 +2,12 @@ import React from "react";
 import steamy from "../../../public/assets/steamy.jpg";
 import nepali from "../../../public/assets/nepali.jpg";
 import tandoori from "../../../public/assets/tandoori.jpg";
-import cheesy from "../../../public/assets/cheesy.jpg";
+import cheesy from "../../../public/assets/cheesyDumplings.jpeg";
 import periperi from "../../../public/assets/periperi.jpg";
 import buldak from "../../../public/assets/buldak.jpg";
 import panFried from "../../../public/assets/panFried.jpg";
 import tandooriFried from "../../../public/assets/tandooriFried.jpg";
-import cheesyFried from "../../../public/assets/cheesyFried.jpg";
+import cheesyFried from "../../../public/assets/cheesyDumplings.jpeg";
 import periperiFried from "../../../public/assets/periperiFried.jpg";
 import buldakFried from "../../../public/assets/buldakFried.jpg";
 import box9 from "../../../public/assets/box9.jpg";
@@ -64,7 +64,7 @@ const List = () => {
   const fried = [
     {
       media: panFried,
-      name: "Pan dumplings",
+      name: "Pan Fried dumplings",
       price: 500,
       description:
         "Pan-fried for a crispy texture and juicy center. The perfect combo of crunch and softness.",
