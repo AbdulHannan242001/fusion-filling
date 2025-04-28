@@ -46,7 +46,7 @@ const Gallery = () => {
               </p>
               <Button text="Order Now" href={"/menu"} />
             </div>
-            <div className="w-full min-h-[300px] h-full relative md:h-[60dvh]">
+            <div className="w-full min-h-[450px] h-full relative md:h-[60dvh]">
               <Image
                 src={cheesyDumplings}
                 alt="Fusion Filling Banner"
@@ -57,7 +57,7 @@ const Gallery = () => {
             </div>
           </div>
           <div className="md:w-4/12 flex flex-col w-full">
-            <div className="w-full min-h-[300px] h-full relative md:h-[60dvh]">
+            <div className="w-full min-h-[450px] h-full relative md:h-[60dvh]">
               <Image
                 src={tandooriDumplings}
                 alt="Fusion Filling Banner"
@@ -89,7 +89,7 @@ const Gallery = () => {
               </p>
               <Button text="Order Now" href={"/menu"} />
             </div>
-            <div className="w-full min-h-[300px] h-full relative md:h-[60dvh]">
+            <div className="w-full min-h-[450px] h-full relative md:h-[60dvh]">
               <Image
                 src={nepaliDumplings}
                 alt="Fusion Filling Banner"
