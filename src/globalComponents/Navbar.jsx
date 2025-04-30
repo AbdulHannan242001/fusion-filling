@@ -21,7 +21,9 @@ const Navbar = () => {
           <p className="text-xs md:text-base">+92 370 8259 370</p>
         </div>
         <div className="flex flex-row gap-[15px] text-gray-300 flex-1 justify-center items-center textbase">
-          <p className="text-xs md:text-base"> weekdays 9:00am to 7:00pm | weekends 9:00am to 8:00pm </p>
+          <p className="text-xs md:text-base">
+            Delivery timings 04:00 PM to 10:00 PM
+          </p>
         </div>
         <div className="font-jaini hidden lg:flex flex-row gap-[20px] lg:w-[300px]">
           <p className="flex flex-row gap-[5px] items-center justify-center text-xs md:text-base md:ml-auto">
@@ -31,25 +33,31 @@ const Navbar = () => {
           <p className="text-xs md:text-base">fusionfillings@gmail.com</p>
         </div>
       </div>
-      <div className="flex flex-row justify-center items-center gap-[30px] px-[10px]">
-        <Link href="/" className="font-jaini text-lg md:text-2xl">Home</Link>
-        <Link href="/menu" className="font-jaini text-lg md:text-2xl">Menu</Link>
+      <div className="flex flex-row justify-between items-center gap-[30px] px-[30px]">
         <div className="md:block hidden h-[100px] w-[100px]">
           <Image src={logo} alt="logo" width={100} height={100} />
         </div>
         <div className="md:hidden block h-[50px] w-[50px]">
           <Image src={logo} alt="logo" width={50} height={50} />
         </div>
-        <Link href="/about" className="font-jaini text-lg md:text-2xl">About</Link>
-        <button
-          onClick={() => setIsCartOpen(true)}
-          className="cursor-pointer relative"
-        >
-          <TbShoppingCart size={32} />
-          {cartItems.length > 0 && (
-              <span className="absolute -top-1 -right-1 h-3 w-3 bg-red-500 rounded-full" />
+        <div className="flex flex-row gap-[30px] justify-center items-center">
+          <Link href="/" className="font-jaini text-lg md:text-2xl">
+            Home
+          </Link>
+          <Link href="/menu" className="font-jaini text-lg md:text-2xl">
+            Menu
+          </Link>
+          {/* <Link href="/about" className="font-jaini text-lg md:text-2xl">About</Link> */}
+          <button
+            onClick={() => setIsCartOpen(true)}
+            className="cursor-pointer relative"
+          >
+            <TbShoppingCart size={32} />
+            {cartItems.length > 0 && (
+              <span className="absolute -top-2 -right-2 size-5 flex items-center justify-center text-xs bg-red-500 rounded-full animate-bounce"> {cartItems.length} </span>
             )}
-        </button>
+          </button>
+        </div>
       </div>
     </main>
   );

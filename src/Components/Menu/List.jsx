@@ -4,19 +4,19 @@ import nepali from "../../../public/assets/nepali.jpg";
 import tandoori from "../../../public/assets/tandoori.jpg";
 import cheesy from "../../../public/assets/cheesyDumplings.jpeg";
 import periperi from "../../../public/assets/periperi.jpg";
-import buldak from "../../../public/assets/buldak.jpg";
+import buldak from "../../../public/assets/buldak.jpeg";
 import panFried from "../../../public/assets/panFried.jpg";
 import tandooriFried from "../../../public/assets/tandooriFried.jpg";
 import cheesyFried from "../../../public/assets/cheesyDumplings.jpeg";
 import periperiFried from "../../../public/assets/periperiFried.jpg";
-import buldakFried from "../../../public/assets/buldakFried.jpg";
+import buldakFried from "../../../public/assets/buldakFried.jpeg";
 import box9 from "../../../public/assets/box9.jpg";
 import box12 from "../../../public/assets/box12.jpg";
 import red from "../../../public/assets/red.jpg";
 import soy from "../../../public/assets/soy.jpg";
 import chilli from "../../../public/assets/chilli.jpg";
 import ItemCard from "./ItemCard";
-        
+
 const List = () => {
   const steamed = [
     {
@@ -57,7 +57,8 @@ const List = () => {
       media: buldak,
       name: "buldak dumplings",
       price: 650,
-      description: "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+      description:
+        "Spicy, crispy, and oh-so-satisfying. Buldak dumplings, In rice paper.",
     },
   ];
 
@@ -95,7 +96,7 @@ const List = () => {
       name: "buldak dumplings",
       price: 850,
       description:
-        "Our signature house special — bursting with flavor, spice, and love.",
+        "Spicy, crispy, and oh-so-satisfying. Buldak dumplings, In rice paper fried golden-brown.",
     },
   ];
 
@@ -122,21 +123,21 @@ const List = () => {
       name: "red signature",
       price: 50,
       description:
-        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+        "Our dumpling's best friend: the bold, fiery Red Signature Sauce. Spicy, savory, and absolutely essential. ",
     },
     {
       media: soy,
       name: "Soy Dip",
       price: 50,
       description:
-        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+        "Simple yet powerful. our soy dip adds just the right touch of flavor to every dumpling experience.",
     },
     {
       media: chilli,
       name: "chilli oil",
       price: 50,
       description:
-        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+        "For those who like their dumplings with a kick. Bold, spicy, and dangerously addictive.",
     },
   ];
 
@@ -146,7 +147,9 @@ const List = () => {
         Craving something delicious? Try one of our favorites!
       </h2>
       <div className="flex flex-col gap-[10px]">
-        <h1 className="uppercase font-jaini text-2xl md:text-4xl">steamed dumplings</h1>
+        <h1 className="uppercase font-jaini text-2xl md:text-4xl">
+          steamed dumplings
+        </h1>
         <div className="flex flex-row flex-wrap lg:justify-start justify-between gap-y-[30px] lg:gap-x-[10px] xl:gap-x-[40px]">
           {steamed.map((item, index) => (
             <ItemCard
@@ -160,7 +163,9 @@ const List = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[10px]">
-        <h1 className="uppercase font-jaini text-2xl md:text-4xl">fried dumplings</h1>
+        <h1 className="uppercase font-jaini text-2xl md:text-4xl">
+          fried dumplings
+        </h1>
         <div className="flex flex-row flex-wrap lg:justify-start justify-between gap-y-[30px] lg:gap-x-[10px] xl:gap-x-[40px]">
           {fried.map((item, index) => (
             <ItemCard
@@ -174,7 +179,9 @@ const List = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[10px]">
-        <h1 className="uppercase font-jaini text-2xl md:text-4xl">Box of flavors</h1>
+        <h1 className="uppercase font-jaini text-2xl md:text-4xl">
+          Box of flavors
+        </h1>
         <div className="flex flex-row flex-wrap lg:justify-start justify-between gap-y-[30px] lg:gap-x-[10px] xl:gap-x-[40px]">
           {box.map((item, index) => (
             <ItemCard

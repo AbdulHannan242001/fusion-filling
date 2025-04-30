@@ -17,7 +17,7 @@ const About = () => {
             alt="about"
             width={50}
             height={40}
-            className="mt-0 md:-mt-[80px]"
+            className="mt-0 md:-mt-[80px] width-auto height-auto"
           />
           <div className="flex flex-col pt-0 md:pt-[20px] gap-0 md:gap-[20px]">
             <h1 className="text-2xl md:text-4xl font-jaini text-primary uppercase">
@@ -36,7 +36,7 @@ const About = () => {
             alt="about"
             width={50}
             height={40}
-            className="mt-0 md:-mt-[80px]"
+            className="mt-0 md:-mt-[80px] width-auto height-auto"
           />
           <div className="flex flex-col pt-0 md:pt-[20px] gap-0 md:gap-[20px]">
             <h1 className="text-2xl md:text-4xl font-jaini text-primary uppercase">
@@ -55,7 +55,7 @@ const About = () => {
             alt="about"
             width={50}
             height={40}
-            className="mt-0 md:-mt-[80px]"
+            className="mt-0 md:-mt-[80px] width-auto height-auto"
           />
           <div className="flex flex-col pt-0 md:pt-[20px] gap-0 md:gap-[20px]">
             <h1 className="text-2xl md:text-4xl font-jaini text-primary uppercase">
@@ -75,15 +75,17 @@ const About = () => {
             src={aboutMain}
             alt="A plate of dumplings with red chilli"
             fill
+            sizes="auto"
             className="object-cover object-center"
             priority
           />
         </div>
-        <div className="absolute h-3/5 w-[350px] right-0 top-[50%] -translate-y-1/2 shadow-black shadow-xl">
+        <div className="absolute h-3/5 w-[300px] right-0 top-[50%] -translate-y-1/2 shadow-black shadow-xl">
           <Image
             src={aboutSmall}
             alt="A plate of dumplings with smokey screen"
             fill
+            sizes="auto"
             className="object-cover object-center"
             priority
           />

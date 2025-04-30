@@ -29,6 +29,7 @@ const Gallery = () => {
           src={steamyDumplings}
           alt="Fusion Filling Banner"
           fill
+          sizes="auto"
           className=""
           priority
         />
@@ -51,6 +52,7 @@ const Gallery = () => {
                 src={cheesyDumplings}
                 alt="Fusion Filling Banner"
                 fill
+                sizes="auto"
                 className="object-cover object-center"
                 priority
               />
@@ -62,18 +64,18 @@ const Gallery = () => {
                 src={tandooriDumplings}
                 alt="Fusion Filling Banner"
                 fill
+                sizes="auto"
                 className="object-cover object-center"
                 priority
               />
             </div>
             <div className="w-full h-full flex flex-col items-center justify-center bg-foreground py-[30px] md:h-[60dvh]">
               <h2 className="text-2xl md:text-4xl uppercase font-jaini mb-[20px]">
-                tandoori dumplings
+                peri peri dumplings
               </h2>
               <p className="text-xs md:text-base font-light text-center mb-[10px] px-[10px] md:px-[30px]">
-                Inspired by Pakistan’s love for spice! Dumplings filled with
-                tender meat and marinated in homemade tandoori masala for a bold
-                desi kick in every bite.
+                A fusion of spicy peri peri sauce with a bold filling. These dumplings are spicy,
+                bold, and have a unique flavor you won’t find anywhere else.
               </p>
               <Button text="Order Now" href={"/menu"} />
             </div>
@@ -94,6 +96,7 @@ const Gallery = () => {
                 src={nepaliDumplings}
                 alt="Fusion Filling Banner"
                 fill
+                sizes="auto"
                 className="object-cover object-center"
                 priority
               />

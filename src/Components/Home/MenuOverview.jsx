@@ -10,7 +10,7 @@ import panFried from "../../../public/assets/panFried.jpg";
 import tandooriFried from "../../../public/assets/tandooriFried.jpg";
 import cheesyFried from "../../../public/assets/cheesyDumplings.jpeg";
 import periperiFried from "../../../public/assets/periperiFried.jpg";
-import buldakFried from "../../../public/assets/buldakFried.jpg";
+import buldakFried from "../../../public/assets/buldakFried.jpeg";
 import menuBanner from "../../../public/assets/menuBanner.jpg";
 import { FaStar } from "react-icons/fa";
 import Button from "@/globalComponents/Button";
@@ -126,7 +126,7 @@ const MenuOverview = () => {
       name: "buldak dumplings",
       price: 850,
       description:
-        "Our signature house special — bursting with flavor, spice, and love.",
+        "Spicy, crispy, and oh-so-satisfying. Buldak dumplings, In rice paper fried golden brown.",
       rating: 5,
     },
   ];

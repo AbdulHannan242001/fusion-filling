@@ -2,7 +2,6 @@ import React from "react";
 import logo from "../../public/assets/logo.png";
 import { FaFacebook } from "react-icons/fa";
 import {
-  TbBrandWhatsappFilled,
   TbBrandInstagram,
   TbPhoneFilled,
   TbMail,
@@ -28,7 +27,6 @@ const Footer = () => {
             </h3>
             <div className="flex flex-row gap-[15px] text-gray-300">
               <FaFacebook size={24} />
-              <TbBrandWhatsappFilled size={24} />
               <TbBrandInstagram size={24} />
             </div>
           </div>
@@ -43,9 +41,9 @@ const Footer = () => {
               <li className="">
                 <Link href="/menu">Menu</Link>
               </li>
-              <li className="">
+              {/* <li className="">
                 <Link href="/about">About</Link>
-              </li>
+              </li> */}
             </ul>
           </div>
           <div className="w-fit flex flex-col gap-[10px]">

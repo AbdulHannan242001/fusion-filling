@@ -23,6 +23,7 @@ const CartItem = ({ media, name, price, description, quantity }) => {
         <div className="flex flex-row justify-center items-center border border-primary rounded w-fit ml-auto">
           <button
             onClick={() => updateQuantity(name, quantity - 1)}
+            type="button"
             className="bg-primary text-white px-[10px] cursor-pointer"
           >
             -
@@ -36,6 +37,7 @@ const CartItem = ({ media, name, price, description, quantity }) => {
           />
           <button
             onClick={() => updateQuantity(name, quantity + 1)}
+            type="button"
             className="bg-primary text-white px-[10px] cursor-pointer"
           >
             +

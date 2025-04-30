@@ -1,12 +1,61 @@
 "use client";
 
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useState, useEffect } from "react";
 
 const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {
   const [cartItems, setCartItems] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
+  const [location, setLocation] = useState("");
+  const [canOrder, setCanOrder] = useState(false);
+  const [deliveryFee, setDeliveryFee] = useState(0);
+
+  const lateOrderLoc = [
+    { locName: "loc1", charges: 50 },
+    { locName: "loc2", charges: 50 },
+  ];
+  const earlyOrderLoc = [
+    { locName: "loc3", charges: 100 },
+    { locName: "loc4", charges: 200 },
+  ];
+
+  const checkOrder = () => {
+    const currentTime = new Date().getHours();
+    let orderAllowed = false;
+    let fee = 0;
+
+    // Check lateOrderLoc
+    for (const loc of lateOrderLoc) {
+      if (location === loc.locName) {
+        if (currentTime < 20) {
+          orderAllowed = true;
+          fee = loc.charges;
+        }
+        break;
+      }
+    }
+
+    // Check earlyOrderLoc
+    for (const loc of earlyOrderLoc) {
+      if (location === loc.locName) {
+        if (currentTime < 16) {
+          orderAllowed = true;
+          fee = loc.charges;
+        }
+        break;
+      }
+    }
+
+    setCanOrder(orderAllowed);
+    setDeliveryFee(fee);
+  };
+
+  useEffect(() => {
+    if (location) {
+      checkOrder();
+    }
+  }, [location]);
 
   const addToCart = (item, quantity) => {
     if (quantity < 1) return;
@@ -47,6 +96,11 @@ export const CartProvider = ({ children }) => {
         removeFromCart,
         isCartOpen,
         setIsCartOpen,
+        location,
+        setLocation,
+        canOrder,
+        deliveryFee,
+        checkOrder,
       }}
     >
       {children}

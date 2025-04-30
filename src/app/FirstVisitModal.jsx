@@ -4,7 +4,7 @@ import Modal from '@/globalComponents/Modal';
 import { useState, useEffect } from 'react';
 
 const FirstVisitModal = () => {
-  const [showModal, setShowModal] = useState(false);
+  const [showModal, setShowModal] = useState(true);
 
   useEffect(() => {
     const hasVisited = localStorage.getItem('hasVisited');

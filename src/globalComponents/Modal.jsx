@@ -1,37 +1,78 @@
+"use client";
+
 import Image from "next/image";
-import React from "react";
+import React, { useState } from "react";
 import logo from "../../public/assets/logo.png";
-import Button from "./Button";
+import { useCart } from "@/context/CartContext";
 
 const Modal = ({ onClose }) => {
+  const { setLocation, checkOrder, canOrder } = useCart();
+  const [selectedRegion, setSelectedRegion] = useState("");
+  const regions = ["loc1", "loc2", "loc3", "loc4"];
+
+  const handleRegionChange = (e) => {
+    const region = e.target.value;
+    setSelectedRegion(region);
+    if (region) {
+      console.log("Selected region:", region); // Debug log
+      setLocation(region);
+      localStorage.setItem("selectedRegion", region); // Persist to localStorage
+      checkOrder();
+    }
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    console.log("Form submitted", selectedRegion); // Debug log
+    if (selectedRegion) {
+      onClose();
+    } else {
+      alert("Please select a region before submitting.");
+    }
+  };
+
   return (
-    <main className="h-screen w-screen fixed top-0 left-0 bg-black/50 z-[9999]">
-      <div className="p-[30px] w-fit h-fit flex flex-col items-center justify-center min-w-[500px] gap-[10px] bg-foreground absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+    <main className="h-screen w-screen fixed top-0 left-0 backdrop-blur-sm z-[9999]">
+      <div className="p-[10px] rounded-lg w-fit h-fit flex flex-col items-center justify-center md:w-[500px] gap-[10px] bg-foreground absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
         <div className="relative">
           <Image src={logo} alt="modal" width={100} height={100} />
         </div>
         <p className="font-jaini text-2xl text-primary uppercase mb-[10px]">
           Please Select your area
         </p>
-        <form action="" className="flex flex-col gap-[10px]">
-          <select className="p-[10px] border border-primary rounded-md bg-foreground">
-            <option value="Kathmandu">Kathmandu</option>
-            <option value="Lalitpur">Lalitpur</option>
-          </select>
-          <textarea
-            name=""
-            id=""
-            cols="50"
-            rows="2"
-            className="p-[10px] border border-primary rounded-md"
-            placeholder="Enter your complete address"
-          ></textarea>
-          <Button
-            text={"Submit"}
-            onClick={() => {
-              onClose();
-            }}
+        {!canOrder && selectedRegion && (
+          <p className="text-red-500 text-sm text-center">
+            Sorry, we are not accepting orders from {selectedRegion} at this time.
+          </p>
+        )}
+        <form onSubmit={handleSubmit} className="flex flex-col gap-[10px] w-full">
+          <input
+            type="text"
+            value="Karachi"
+            readOnly
+            className="p-[10px] border border-primary rounded-md bg-foreground"
           />
+          <select
+            value={selectedRegion}
+            onChange={handleRegionChange}
+            className="p-[10px] border border-primary rounded-md bg-foreground"
+          >
+            <option value="" disabled>
+              Select a region
+            </option>
+            {regions.map((region, index) => (
+              <option key={index} value={region}>
+                {region}
+              </option>
+            ))}
+          </select>
+          <button
+            type="submit"
+            className="font-jaini uppercase px-3 py-1 hover:text-white hover:bg-primary border border-primary text-primary rounded-md text-3xl disabled:opacity-50 disabled:cursor-not-allowed"
+            disabled={!selectedRegion}
+          >
+            Submit
+          </button>
         </form>
       </div>
     </main>

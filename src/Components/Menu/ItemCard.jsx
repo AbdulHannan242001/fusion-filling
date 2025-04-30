@@ -6,7 +6,7 @@ import { TbHeart, TbShoppingCart } from "react-icons/tb";
 import { useCart } from "@/context/CartContext";
 
 const ItemCard = ({ media, name, price, description }) => {
-  const { cartItems, addToCart, updateQuantity } = useCart();
+  const { cartItems, addToCart, updateQuantity, setIsCartOpen } = useCart();
   const itemInCart = cartItems.find((item) => item.name === name);
   const [quantity, setQuantity] = useState(
     itemInCart ? itemInCart.quantity : 1
@@ -16,6 +16,7 @@ const ItemCard = ({ media, name, price, description }) => {
     const initialQuantity = 1;
     setQuantity(initialQuantity);
     addToCart({ media, name, price, description }, initialQuantity);
+    setIsCartOpen(true);
   };
 
   const handleQuantityChange = (newQuantity) => {
@@ -32,6 +33,7 @@ const ItemCard = ({ media, name, price, description }) => {
           src={media}
           alt={name}
           fill
+          sizes="auto"
           className="object-center object-cover"
         />
       </div>
@@ -45,9 +47,18 @@ const ItemCard = ({ media, name, price, description }) => {
             RS {price}
           </h2>
         </div>
-        <p className="text-xs md:text-base font-light leading-tight">{description}</p>
+        <p className="text-xs md:text-base font-light leading-tight">
+          {description}
+        </p>
         <div className="mt-auto">
-          {!itemInCart ? (
+          <button
+            onClick={handleAddToCart}
+            className="cursor-pointer w-full flex flex-row gap-2 items-center justify-center bg-primary hover:bg-primary-dark text-white font-jaini py-[5px] rounded"
+          >
+            Add to cart
+            <TbShoppingCart size={20} />
+          </button>
+          {/* {!itemInCart ? (
             <button
               onClick={handleAddToCart}
               className="cursor-pointer w-full flex flex-row gap-2 items-center justify-center bg-primary hover:bg-primary-dark text-white font-jaini py-[5px] rounded"
@@ -77,7 +88,7 @@ const ItemCard = ({ media, name, price, description }) => {
                 +
               </button>
             </div>
-          )}
+          )} */}
         </div>
       </div>
     </div>
