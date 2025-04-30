@@ -274,7 +274,7 @@ const Main = () => {
               </p>
               <p className="text-xs md:text-sm">Rs. {grandTotal}</p>
             </div>
-            <Button text={"Place Order"} type="submit" />
+            <button className="w-full py-2 font-jaini text-primary text-2xl border border-primary hover:bg-primary hover:text-white rounded-md cursor-pointer transition-colors duration-300 ease-in">Place Order</button>
           </div>
           <textarea
             name="order_summary"
