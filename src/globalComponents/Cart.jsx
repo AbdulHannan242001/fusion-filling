@@ -63,10 +63,10 @@ const Cart = () => {
 
     emailjs
       .sendForm(
-        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
-        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
+        "service_2mlllvj",
+        "template_j09z6fj",
         form.current,
-        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
+        "12Yv07SznbMJwbFjB"
       )
       .then(
         (result) => {
