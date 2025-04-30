@@ -6,7 +6,7 @@ const CartItem = ({ media, name, price, description, quantity }) => {
   const { updateQuantity } = useCart();
   
   return (
-    <div className="w-full bg-background p-1 rounded flex flex-row justify-center items-center gap-[10px] mb-2">
+    <div className="w-full bg-background p-[10px]  rounded flex flex-row justify-center items-center gap-[10px] mb-2">
       <div className="hidden md:block relative h-[100px] w-[100px]">
         <Image
           src={media}
@@ -16,7 +16,7 @@ const CartItem = ({ media, name, price, description, quantity }) => {
       </div>
       <div className="flex flex-col gap-[10px] flex-1">
         <div className="flex flex-row items-center justify-between">
-          <p className="font-jaini text-lg md:text-2xl">{name}</p>
+          <p className="font-jaini text-lg md:text-2xl uppercase">{name}</p>
           <p className="font-jaini text-lg md:text-2xl text-primary">Rs {price * quantity}</p>
         </div>
         <p className="text-xs font-light">{description}</p>

@@ -67,7 +67,7 @@ const Cart = () => {
               </p>
               <p className="text-xs md:text-sm">Rs. {grandTotal}</p>
             </div>
-            <Button text={"Check Out"} href={"/checkout"} />
+            <Button text={"Check Out"} href={"/checkout"} onClick={() => setIsCartOpen(false)} />
           </div>
         </div>
       </div>

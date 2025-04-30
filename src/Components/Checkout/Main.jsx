@@ -134,13 +134,13 @@ const Main = () => {
       <form
         ref={form}
         onSubmit={sendEmail}
-        className="flex flex-col lg:flex-row justify-center items-start gap-[30px] lg:gap-[60px] h-full"
+        className="flex flex-col lg:flex-row justify-center items-stretch gap-[30px] lg:gap-[60px] h-full"
       >
-        <div className="flex flex-col gap-[10px] md:gap-[30px] bg-foreground p-[10px] md:p-[30px] w-full lg:w-8/12 h-full">
+        <div className="flex flex-col gap-[10px] md:gap-[30px] bg-foreground p-[10px] md:p-[30px] w-full lg:w-8/12">
           <p className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
             personal details
           </p>
-          <div className="flex flex-col gap-[30px] bg-background p-[10px] shadow-black/50 shadow-lg">
+          <div className="flex flex-col gap-[30px] bg-background p-[10px] shadow-black/50 shadow-lg rounded">
             <div className="flex flex-col gap-[30px] lg:flex-row items-center">
               <div className="w-full">
                 <input
@@ -212,14 +212,16 @@ const Main = () => {
           <p className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
             Special Instructions (if any)
           </p>
-          <div className="flex flex-col gap-[30px] bg-background p-[10px] shadow-black/50 shadow-lg">
+          <div className="flex flex-col gap-[30px] bg-background p-[10px] shadow-black/50 shadow-lg rounded">
             <div>
               <textarea
                 type="text"
                 name="user_instructions"
                 placeholder="Enter your special instructions here"
                 className={`w-full border ${
-                  errors.user_instructions ? "border-red-500" : "border-white/40"
+                  errors.user_instructions
+                    ? "border-red-500"
+                    : "border-white/40"
                 } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
               />
               {errors.user_instructions && (
@@ -232,20 +234,30 @@ const Main = () => {
           <p className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
             Payment Method
           </p>
-          <div className="flex flex-col gap-[30px] bg-background p-[10px] shadow-black/50 shadow-lg">
+          <div className="flex flex-col gap-[30px] bg-background p-[10px] shadow-black/50 shadow-lg rounded">
             <div className="p-[10px] rounded-md border border-primary bg-foreground w-fit">
-              <p className="flex flex-row items-center gap-[10px] text-sm"> <span><TbCash size={20} className="text-primary" /></span> Cash On Delivery</p>
+              <p className="flex flex-row items-center gap-[10px] text-sm">
+                {" "}
+                <span>
+                  <TbCash size={20} className="text-primary" />
+                </span>{" "}
+                Cash On Delivery
+              </p>
             </div>
           </div>
         </div>
 
-        <div className="flex flex-col gap-[10px] md:gap-[30px] bg-foreground p-[10px] md:p-[30px] w-full lg:w-4/12 h-full">
-          <div className="flex-1 overflow-y-auto">
-            {cartItems.length > 0 ? (
-              cartItems.map((item, index) => <CartItem key={index} {...item} />)
-            ) : (
-              <p className="text-gray-400 text-center">Your cart is empty</p>
-            )}
+        <div className="flex flex-col gap-[10px] md:gap-[30px] bg-foreground p-[10px] md:p-[30px] w-full lg:w-4/12">
+          <div className="max-h-[calc(100vh-300px)] overflow-y-auto">
+            <div className="flex-1">
+              {cartItems.length > 0 ? (
+                cartItems.map((item, index) => (
+                  <CartItem key={index} {...item} />
+                ))
+              ) : (
+                <p className="text-gray-400 text-center">Your cart is empty</p>
+              )}
+            </div>
           </div>
           <div className="flex flex-col gap-3">
             <div className="flex flex-row items-center justify-between w-full">
