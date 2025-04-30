@@ -18,8 +18,8 @@ import Button from "@/globalComponents/Button";
 const MenuOverview = () => {
   const Card = ({ media, name, price, description, rating }) => {
     return (
-      <div className="h-fit flex flex-col md:flex-row border justify-center items-center gap-[5px] border-primary py-[20px] px-[10px]">
-        <div className="w-[150px] h-[150px] md:w-[120px] md:h-[100px] rounded-full relative overflow-hidden">
+      <div className="h-fit flex flex-col lg:flex-row border justify-center items-center gap-[5px] border-primary py-[20px] px-[10px]">
+        <div className="w-[150px] h-[150px] lg:w-[120px] lg:h-[100px] rounded-full relative overflow-hidden">
           <Image
             src={media}
             alt={name || "Menu item"}
@@ -30,15 +30,15 @@ const MenuOverview = () => {
         </div>
         <div className="w-full flex flex-col gap-[5px]">
           <div className="flex flex-row justify-between items-center">
-            <h2 className="text-lg md:text-2xl font-jaini uppercase">{name}</h2>
-            <h2 className="text-lg md:text-2xl font-jaini uppercase text-primary">
+            <h2 className="text-lg lg:text-2xl font-jaini uppercase">{name}</h2>
+            <h2 className="text-lg lg:text-2xl font-jaini uppercase text-primary">
               RS {price}
             </h2>
           </div>
-          <p className="text-xs md:text-base font-light">{description}</p>
+          <p className="text-xs lg:text-base font-light">{description}</p>
           <div className="flex flex-row gap-[5px]">
             {Array.from({ length: rating }).map((_, index) => (
-              <FaStar key={index} className="text-primary-dark text-xs md:text-base" />
+              <FaStar key={index} className="text-primary-dark text-xs lg:text-base" />
             ))}
           </div>
         </div>
@@ -132,18 +132,18 @@ const MenuOverview = () => {
   ];
 
   return (
-    <main className="py-[30px] md:py-[60px] px-[10px] md:px-[30px] flex flex-col gap-[10px]">
+    <main className="py-[30px] lg:py-[60px] px-[10px] lg:px-[30px] flex flex-col gap-[10px]">
       <div className="w-full justify-center items-center flex flex-col">
-        <h1 className="text-4xl md:text-8xl font-damion text-primary uppercase">
+        <h1 className="text-4xl lg:text-8xl font-damion text-primary uppercase">
           OUR MENU
         </h1>
-        <p className="text-3xl md:text-6xl font-jaini leading-none uppercase tracking-widest">
+        <p className="text-3xl lg:text-6xl font-jaini leading-none uppercase tracking-widest">
           Explore the Flavors You Love
         </p>
       </div>
-      <div className=" py-[30px] justify-between items-center flex flex-col md:flex-row gap-[30px] h-full">
-        <div className="w-full md:w-4/12 h-full">
-          <h1 className="uppercase font-jaini text-2xl md:text-4xl">steamed dumplings</h1>
+      <div className=" py-[30px] justify-between items-center flex flex-col lg:flex-row gap-[30px] h-full">
+        <div className="w-full lg:w-4/12 h-full">
+          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">steamed dumplings</h1>
           <div>
             {steamed.map((item, index) => (
               <Card
@@ -157,7 +157,7 @@ const MenuOverview = () => {
             ))}
           </div>
         </div>
-        <div className="w-full md:w-3/12 h-full rounded-full border-2 border-primary relative overflow-hidden">
+        <div className="w-full lg:w-3/12 h-full rounded-full border-2 border-primary relative overflow-hidden">
           <Image
             src={menuBanner}
             alt="dumpling"
@@ -166,8 +166,8 @@ const MenuOverview = () => {
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="w-full md:w-4/12 h-full">
-          <h1 className="uppercase font-jaini text-2xl md:text-4xl">fried dumplings</h1>
+        <div className="w-full lg:w-4/12 h-full">
+          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">fried dumplings</h1>
           <div className="">
             {fried.map((item, index) => (
               <Card
@@ -182,7 +182,7 @@ const MenuOverview = () => {
           </div>
         </div>
       </div>
-      <div className="w-fit mx-auto pt-[30px] md:pt-[60px]">
+      <div className="w-fit mx-auto pt-[30px] lg:pt-[60px]">
         <Button text={"See full menu"} href={"/menu"} />
       </div>
     </main>
