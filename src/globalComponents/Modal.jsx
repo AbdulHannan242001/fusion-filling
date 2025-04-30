@@ -8,13 +8,43 @@ import { useCart } from "@/context/CartContext";
 const Modal = ({ onClose }) => {
   const { setLocation, checkOrder, canOrder } = useCart();
   const [selectedRegion, setSelectedRegion] = useState("");
-  const regions = ["loc1", "loc2", "loc3", "loc4"];
+  const regions = [
+    "Malir Cantonment",
+    "Landhi",
+    "Model Colony (Malir)",
+    "Shah Latif Town",
+    "Jinnah Avenue",
+    "Gulzar-e-Hijri",
+    "Saudabad",
+    "Zaman Town",
+    "Shah Faisal Colony",
+    "Khokhrapar",
+    "Korangi",
+    "Gulberg",
+    "Gulshan-e-Iqbal",
+    "Mehran Town",
+    "Liaquatabad",
+    "FB Area",
+    "Azizabad",
+    "Bahadurabad",
+    "Bilal Colony",
+    "North Nazimabad",
+    "Buffer Zone",
+    "PECHS",
+    "Gadap Town (rural)",
+    "Nazimabad",
+    "SITE Area",
+    "New Karachi",
+    "North Karachi",
+    "Clifton",
+    "DHA",
+    "DHA Phases 1–8",
+  ];
 
   const handleRegionChange = (e) => {
     const region = e.target.value;
     setSelectedRegion(region);
     if (region) {
-      console.log("Selected region:", region); // Debug log
       setLocation(region);
       localStorage.setItem("selectedRegion", region); // Persist to localStorage
       checkOrder();
@@ -23,7 +53,6 @@ const Modal = ({ onClose }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log("Form submitted", selectedRegion); // Debug log
     if (selectedRegion) {
       onClose();
     } else {
@@ -42,10 +71,14 @@ const Modal = ({ onClose }) => {
         </p>
         {!canOrder && selectedRegion && (
           <p className="text-red-500 text-sm text-center">
-            Sorry, we are not accepting orders from {selectedRegion} at this time.
+            Sorry, we are not accepting orders from {selectedRegion} at this
+            time.
           </p>
         )}
-        <form onSubmit={handleSubmit} className="flex flex-col gap-[10px] w-full">
+        <form
+          onSubmit={handleSubmit}
+          className="flex flex-col gap-[10px] w-full"
+        >
           <input
             type="text"
             value="Karachi"

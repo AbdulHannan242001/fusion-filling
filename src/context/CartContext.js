@@ -12,12 +12,39 @@ export const CartProvider = ({ children }) => {
   const [deliveryFee, setDeliveryFee] = useState(0);
 
   const lateOrderLoc = [
-    { locName: "loc1", charges: 50 },
-    { locName: "loc2", charges: 50 },
+    { locName: "Malir Cantonment", charges: 220 },
+    { locName: "Landhi", charges: 240 },
+    { locName: "Model Colony (Malir)", charges: 240 },
+    { locName: "Shah Latif Town", charges: 270 },
+    { locName: "Jinnah Avenue", charges: 240 },
+    { locName: "Gulzar-e-Hijri", charges: 360 },
+    { locName: "Saudabad", charges: 300 },
+    { locName: "Zaman Town", charges: 390 },
+    { locName: "Shah Faisal Colony", charges: 420 },
+    { locName: "Khokhrapar", charges: 360 },
   ];
+
   const earlyOrderLoc = [
-    { locName: "loc3", charges: 100 },
-    { locName: "loc4", charges: 200 },
+    { locName: "Korangi", charges: 450 },
+    { locName: "Gulberg", charges: 480 },
+    { locName: "Gulshan-e-Iqbal", charges: 540 },
+    { locName: "Mehran Town", charges: 480 },
+    { locName: "Liaquatabad", charges: 540 },
+    { locName: "FB Area", charges: 600 },
+    { locName: "Azizabad", charges: 600 },
+    { locName: "Bahadurabad", charges: 540 },
+    { locName: "Bilal Colony", charges: 600 },
+    { locName: "North Nazimabad", charges: 600 },
+    { locName: "Buffer Zone", charges: 600 },
+    { locName: "PECHS", charges: 600 },
+    { locName: "Gadap Town (rural)", charges: 600 },
+    { locName: "Nazimabad", charges: 650 },
+    { locName: "SITE Area", charges: 600 },
+    { locName: "New Karachi", charges: 650 },
+    { locName: "North Karachi", charges: 700 },
+    { locName: "Clifton", charges: null },
+    { locName: "DHA", charges: null },
+    { locName: "DHA Phases 1–8", charges: null },
   ];
 
   const checkOrder = () => {
@@ -28,7 +55,7 @@ export const CartProvider = ({ children }) => {
     // Check lateOrderLoc
     for (const loc of lateOrderLoc) {
       if (location === loc.locName) {
-        if (currentTime < 20) {
+        if (currentTime < 24) {
           orderAllowed = true;
           fee = loc.charges;
         }
@@ -39,7 +66,7 @@ export const CartProvider = ({ children }) => {
     // Check earlyOrderLoc
     for (const loc of earlyOrderLoc) {
       if (location === loc.locName) {
-        if (currentTime < 16) {
+        if (currentTime < 20) {
           orderAllowed = true;
           fee = loc.charges;
         }
