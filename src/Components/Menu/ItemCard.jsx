@@ -2,15 +2,20 @@
 
 import Image from "next/image";
 import React, { useState } from "react";
-import { TbHeart, TbShoppingCart } from "react-icons/tb";
+import { TbShoppingCart } from "react-icons/tb";
 import { useCart } from "@/context/CartContext";
 
-const ItemCard = ({ media, name, price, description }) => {
+const ItemCard = ({ media, name, price, description, discount }) => {
   const { cartItems, addToCart, updateQuantity, setIsCartOpen } = useCart();
   const itemInCart = cartItems.find((item) => item.name === name);
   const [quantity, setQuantity] = useState(
     itemInCart ? itemInCart.quantity : 1
   );
+
+  const calcDiscount = (price, discount) => {
+    const discountAmount = (price * discount) / 100;
+    return price + discountAmount;
+  };
 
   const handleAddToCart = () => {
     const initialQuantity = 1;
@@ -27,7 +32,7 @@ const ItemCard = ({ media, name, price, description }) => {
   };
 
   return (
-    <div className="w-full min-w-[280px] max-w-full md:max-w-[310px] min-h-[500px] flex flex-col bg-foreground shadow-black shadow-lg">
+    <div className="w-full min-w-[280px] max-w-full md:max-w-[310px] min-h-[550px] flex flex-col bg-foreground shadow-black shadow-lg">
       <div className="relative h-3/5 w-full">
         <Image
           src={media}
@@ -37,11 +42,16 @@ const ItemCard = ({ media, name, price, description }) => {
           className="object-center object-cover"
         />
       </div>
-      <div className="h-2/5 flex flex-col w-full px-[15px] pb-[15px] gap-[10px]">
-        <div className="w-full flex flex-row items-center justify-end py-[5px]">
-          <TbHeart size={20} />
-        </div>
-        <div className="flex flex-row items-center justify-between">
+      <div className="h-2/5 flex flex-col w-full px-[15px] pb-[15px]">
+        {discount > 0 && (
+          <div className="flex flex-row items-center justify-end gap-[10px] pt-[10px]">
+            <p className="text-lg md:text-2xl font-jaini uppercase text-gray-300 rounded-full px-[10px] bg-red-500">{discount.toFixed(0)}% off</p>
+            <h2 className="text-lg md:text-xl font-mono uppercase text-gray-300 line-through custom-strike-red font-semibold">
+              RS {calcDiscount(price, discount)}
+            </h2>
+          </div>
+        )}
+        <div className="flex flex-row items-center justify-between mb-[10px]">
           <h2 className="text-lg md:text-2xl font-jaini uppercase">{name}</h2>
           <h2 className="text-lg md:text-2xl font-jaini uppercase text-primary">
             RS {price}

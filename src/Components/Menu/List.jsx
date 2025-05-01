@@ -23,6 +23,7 @@ const List = () => {
       media: steamy,
       name: "Steamy dumplings",
       price: 450,
+      discountPerc: 10,
       description:
         "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
     },
@@ -30,13 +31,15 @@ const List = () => {
       media: nepali,
       name: "nepali dumplings",
       price: 450,
+      discountPerc: 10,
       description:
-        "Spicy and full of flavor — a favorite among those who like a little heat!",
+        "Flavor twist you did not see comming. Nepali style hits different.",
     },
     {
       media: tandoori,
       name: "tandoori dumplings",
       price: 600,
+      discountPerc: 10,
       description:
         "Juicy dumplings with soft texture and mild tandoori spices — perfect for desi cravings.",
     },
@@ -44,6 +47,7 @@ const List = () => {
       media: cheesy,
       name: "Cheesy dumplings",
       price: 600,
+      discountPerc: 10,
       description:
         "Soft dumplings loaded with melted cheese — creamy and comforting in every bite.",
     },
@@ -51,14 +55,16 @@ const List = () => {
       media: periperi,
       name: "Peri Peri dumplings",
       price: 600,
+      discountPerc: 10,
       description: "Tangy and fiery — for those who love a spicy kick.",
     },
     {
       media: buldak,
       name: "buldak dumplings",
       price: 650,
+      discountPerc: 10,
       description:
-        "Spicy, crispy, and oh-so-satisfying. Buldak dumplings, In rice paper.",
+        "Cute on the outside, chaos on the inside. Classic steamed dumplings filled with juicy chicken and buldak ramen.",
     },
   ];
 
@@ -67,6 +73,7 @@ const List = () => {
       media: panFried,
       name: "Pan Fried dumplings",
       price: 500,
+      discountPerc: 10,
       description:
         "Pan-fried for a crispy texture and juicy center. The perfect combo of crunch and softness.",
     },
@@ -74,6 +81,7 @@ const List = () => {
       media: tandooriFried,
       name: "tandoori dumplings",
       price: 650,
+      discountPerc: 10,
       description:
         "Golden crispy dumplings filled with bold tandoori flavor — a spicy street-style twist.",
     },
@@ -81,6 +89,7 @@ const List = () => {
       media: cheesyFried,
       name: "Cheesy dumplings",
       price: 650,
+      discountPerc: 10,
       description:
         "Our richest dumplings! Cheese-filled, fried golden-brown, and super indulgent.",
     },
@@ -88,6 +97,7 @@ const List = () => {
       media: periperiFried,
       name: "Peri Peri dumplings",
       price: 650,
+      discountPerc: 10,
       description:
         "Fried and tossed in our homemade peri peri sauce — spicy, crispy, and addictive.",
     },
@@ -95,8 +105,9 @@ const List = () => {
       media: buldakFried,
       name: "buldak dumplings",
       price: 850,
+      discountPerc: 10,
       description:
-        "Spicy, crispy, and oh-so-satisfying. Buldak dumplings, In rice paper fried golden-brown.",
+        "Our signature house special. Wrapped in rice paper, loaded with fire. Crunch, chew and burn - in the best way possible",
     },
   ];
 
@@ -105,15 +116,17 @@ const List = () => {
       media: box9,
       name: "9 piece dumplings",
       price: 870,
+      discountPerc: 15,
       description:
-        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+        "Taste the rainbow of flavours. The ultimate dumpling adventure, all your cravings in one box. (Flavours customization available)",
     },
     {
       media: box12,
       name: "12 piece dumplings",
       price: 1200,
+      discountPerc: 15,
       description:
-        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+        "Taste the rainbow of flavours. The ultimate dumpling adventure, all your cravings in one box. (Flavours customization available)",
     },
   ];
 
@@ -122,6 +135,7 @@ const List = () => {
       media: red,
       name: "red signature",
       price: 50,
+      discountPerc: 0,
       description:
         "Our dumpling's best friend: the bold, fiery Red Signature Sauce. Spicy, savory, and absolutely essential. ",
     },
@@ -129,6 +143,7 @@ const List = () => {
       media: soy,
       name: "Soy Dip",
       price: 50,
+      discountPerc: 0,
       description:
         "Simple yet powerful. our soy dip adds just the right touch of flavor to every dumpling experience.",
     },
@@ -136,6 +151,7 @@ const List = () => {
       media: chilli,
       name: "chilli oil",
       price: 50,
+      discountPerc: 0,
       description:
         "For those who like their dumplings with a kick. Bold, spicy, and dangerously addictive.",
     },
@@ -157,6 +173,7 @@ const List = () => {
               media={item.media}
               name={item.name}
               price={item.price}
+              discount={item.discountPerc}
               description={item.description}
             />
           ))}
@@ -173,6 +190,7 @@ const List = () => {
               media={item.media}
               name={item.name}
               price={item.price}
+              discount={item.discountPerc}
               description={item.description}
             />
           ))}
@@ -189,6 +207,7 @@ const List = () => {
               media={item.media}
               name={item.name}
               price={item.price}
+              discount={item.discountPerc}
               description={item.description}
             />
           ))}
@@ -203,6 +222,7 @@ const List = () => {
               media={item.media}
               name={item.name}
               price={item.price}
+              discount={item.discountPerc}
               description={item.description}
             />
           ))}
