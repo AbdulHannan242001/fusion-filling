@@ -63,7 +63,7 @@ const MenuOverview = () => {
       name: "nepali dumplings",
       price: 450,
       description:
-        "Flavor twist you did not see comming. Nepali style hits different.",
+        "Flavor twist you did not see coming. Nepali style hits different.",
       rating: 5,
     },
     {
@@ -105,7 +105,7 @@ const MenuOverview = () => {
       name: "tandoori dumplings",
       price: 650,
       description:
-        "Golden crispy dumplings filled with bold tandoori flavor — a spicy street-style twist.",
+        "Pan fried, Juicy dumplings with mild tandoori spices — perfect for desi cravings.",
       rating: 5,
     },
     {
@@ -121,7 +121,7 @@ const MenuOverview = () => {
       name: "Peri Peri dumplings",
       price: 650,
       description:
-        "Fried and tossed in our homemade peri peri sauce — spicy, crispy, and addictive.",
+        "Golden crispy dumplings filled with bold peri peri flavor — a spicy street-style twist.",
       rating: 5,
     },
     {

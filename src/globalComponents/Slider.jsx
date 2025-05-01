@@ -44,19 +44,19 @@ const Slider = () => {
     {
       name: "Ayesha K.",
       description:
-        "Fusion Fillings’ Tandoori Dumplings are my absolute favorite! The mild spices and juicy filling make every bite a desi delight, perfect for satisfying my cravings. This home-based kitchen in Pakistan puts so much heart into their food, and the packaging is always spot-on. I’m hooked and have been telling all my friends to try them!",
+        "Fusion Fillings’ Tandoori Dumplings are my absolute favorite! The mild spices and juicy filling make every bite a desi delight, perfect for satisfying my cravings. This home-based kitchen puts so much heart into their food, and the packaging is always spot-on. I’m hooked and have been telling all my friends to try them!",
       rating: 5,
     },
     {
       name: "Zain M.",
       description:
-        "The Peri Peri Fried Dumplings from Fusion Fillings are next-level! That tangy, spicy kick with a crispy outside is pure perfection. You can feel the love from this Pakistani home kitchen in every bite, and the chutney they include is amazing. I order these weekly now and can’t stop raving about them to everyone!",
+        "The Peri Peri Fried Dumplings from Fusion Fillings are next-level! That tangy, spicy kick with a crispy outside is pure perfection. You can feel the love in every bite, and the chutney they include is amazing. I order these weekly now and can’t stop raving about them to everyone!",
       rating: 5,
     },
     {
       name: "Sana R.",
       description:
-        "I’m obsessed with Fusion Fillings’ Cheesy Dumplings! The melted cheese inside is so creamy and comforting, like a warm hug in food form. This home-based gem in Pakistan nails it with fresh ingredients and thoughtful packaging. My family loves them, and we’re already planning our next order!",
+        "I’m obsessed with Fusion Fillings’ Cheesy Dumplings! The melted cheese inside is so creamy and comforting, like a warm hug in food form. This home-based gem nails it with fresh ingredients and thoughtful packaging. My family loves them, and we’re already planning our next order!",
       rating: 5,
     },
   ];

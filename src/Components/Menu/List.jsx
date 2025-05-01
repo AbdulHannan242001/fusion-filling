@@ -15,6 +15,7 @@ import box12 from "../../../public/assets/box12.jpg";
 import red from "../../../public/assets/red.jpg";
 import soy from "../../../public/assets/soy.jpg";
 import chilli from "../../../public/assets/chilli.jpg";
+import tandooriDumplings from "../../../public/assets/tandooriDumplings.jpeg";
 import ItemCard from "./ItemCard";
 
 const List = () => {
@@ -33,7 +34,7 @@ const List = () => {
       price: 450,
       discountPerc: 10,
       description:
-        "Flavor twist you did not see comming. Nepali style hits different.",
+        "Flavor twist you did not see coming. Nepali style hits different.",
     },
     {
       media: tandoori,
@@ -57,6 +58,13 @@ const List = () => {
       price: 600,
       discountPerc: 10,
       description: "Tangy and fiery — for those who love a spicy kick.",
+    },
+    {
+      media: tandooriDumplings,
+      name: "Peri Peri extra spicy",
+      price: 650,
+      discountPerc: 10,
+      description: "Soft dumplings loaded with chicken and tossed in peri peri sauce.",
     },
     {
       media: buldak,

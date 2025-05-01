@@ -71,12 +71,11 @@ const Gallery = () => {
             </div>
             <div className="w-full h-full flex flex-col items-center justify-center bg-foreground py-[30px] lg:h-[60dvh]">
               <h2 className="text-2xl lg:text-4xl uppercase font-jaini mb-[20px]">
-                peri peri dumplings
+                peri peri extra spicy
               </h2>
               <p className="text-xs lg:text-base font-light text-center mb-[10px] px-[10px] lg:px-[30px]">
-                A fusion of spicy peri peri sauce with a bold filling. These
-                dumplings are spicy, bold, and have a unique flavor you won’t
-                find anywhere else.
+                Soft dumplings loaded with chicken and tossed in peri peri
+                sauce.
               </p>
               <Button text="Order Now" href={"/menu"} />
             </div>
@@ -87,7 +86,7 @@ const Gallery = () => {
                 nepali dumplings
               </h2>
               <p className="text-xs lg:text-base font-light text-center mb-[10px] px-[10px] lg:px-[30px]">
-                Flavor twist you did not see comming. Nepali style hits
+                Flavor twist you did not see coming. Nepali style hits
                 different.
               </p>
               <Button text="Order Now" href={"/menu"} />

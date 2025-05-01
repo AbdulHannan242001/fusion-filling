@@ -29,7 +29,7 @@ const AboutCTA = () => {
             food and creative flavors. Every dumpling is handmade in our kitchen
             with fresh ingredients, bold spices, and a whole lot of care. From
             cheesy bites to spicy tandoori twists, our menu brings a fusion of
-            taste straight from our home to yours. No shortcuts, just real food
+            taste straight from our home to your heart. No shortcuts, just real food
             made with heart. Thank you for supporting small businesses and
             choosing homemade over ordinary.
           </p>

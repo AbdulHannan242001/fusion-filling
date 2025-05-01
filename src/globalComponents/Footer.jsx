@@ -84,7 +84,7 @@ const Footer = () => {
       </div>
       <div className="flex items-center justify-center pb-[10px] gap-1 text-xs text-gray-300">
         Powered by{" "}
-        <a href="http://" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.saskasolutions.com/" target="_blank" rel="noopener noreferrer" className="underline text-sky-400">
           {" "}
           SASKA Solutions{" "}
         </a>
