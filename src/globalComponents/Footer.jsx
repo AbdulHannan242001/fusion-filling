@@ -1,11 +1,7 @@
 import React from "react";
 import logo from "../../public/assets/logo.png";
 import { FaFacebook } from "react-icons/fa";
-import {
-  TbBrandInstagram,
-  TbPhoneFilled,
-  TbMail,
-} from "react-icons/tb";
+import { TbBrandInstagram, TbPhoneFilled, TbMail } from "react-icons/tb";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -26,8 +22,20 @@ const Footer = () => {
               Follow Us On
             </h3>
             <div className="flex flex-row gap-[15px] text-gray-300">
-              <FaFacebook size={24} />
-              <TbBrandInstagram size={24} />
+              <a
+                href="https://www.facebook.com/profile.php?id=61566733630907"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaFacebook size={24} />
+              </a>
+              <a
+                href="https://www.instagram.com/fusionfillings/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <TbBrandInstagram size={24} />
+              </a>
             </div>
           </div>
           <div className="w-fit flex flex-col gap-[10px]">
@@ -73,6 +81,13 @@ const Footer = () => {
       <div className="flex items-center justify-center py-[10px] gap-1">
         <p className="text-xs text-gray-300">© 2025 Fusion Fillings. </p>
         <p className="text-xs">Taste the love in every bite!</p>
+      </div>
+      <div className="flex items-center justify-center pb-[10px] gap-1 text-xs text-gray-300">
+        Powered by{" "}
+        <a href="http://" target="_blank" rel="noopener noreferrer">
+          {" "}
+          SASKA Solutions{" "}
+        </a>
       </div>
     </main>
   );

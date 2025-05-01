@@ -25,7 +25,7 @@ const List = () => {
       price: 450,
       discountPerc: 10,
       description:
-        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with red signature sauce.",
     },
     {
       media: nepali,

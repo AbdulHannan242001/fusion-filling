@@ -38,7 +38,10 @@ const MenuOverview = () => {
           <p className="text-xs lg:text-base font-light">{description}</p>
           <div className="flex flex-row gap-[5px]">
             {Array.from({ length: rating }).map((_, index) => (
-              <FaStar key={index} className="text-primary-dark text-xs lg:text-base" />
+              <FaStar
+                key={index}
+                className="text-primary-dark text-xs lg:text-base"
+              />
             ))}
           </div>
         </div>
@@ -52,7 +55,7 @@ const MenuOverview = () => {
       name: "Steamy dumplings",
       price: 450,
       description:
-        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with chutney.",
+        "Classic steamed dumplings filled with juicy chicken or veggies, served fresh with red signature sauce.",
       rating: 5,
     },
     {
@@ -60,7 +63,7 @@ const MenuOverview = () => {
       name: "nepali dumplings",
       price: 450,
       description:
-        "Spicy and full of flavor — a favorite among those who like a little heat!",
+        "Flavor twist you did not see comming. Nepali style hits different.",
       rating: 5,
     },
     {
@@ -143,7 +146,9 @@ const MenuOverview = () => {
       </div>
       <div className=" py-[30px] justify-between items-center flex flex-col lg:flex-row gap-[30px] h-full">
         <div className="w-full lg:w-4/12 h-full">
-          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">steamed dumplings</h1>
+          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">
+            steamed dumplings
+          </h1>
           <div>
             {steamed.map((item, index) => (
               <Card
@@ -167,7 +172,9 @@ const MenuOverview = () => {
           />
         </div>
         <div className="w-full lg:w-4/12 h-full">
-          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">fried dumplings</h1>
+          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">
+            fried dumplings
+          </h1>
           <div className="">
             {fried.map((item, index) => (
               <Card

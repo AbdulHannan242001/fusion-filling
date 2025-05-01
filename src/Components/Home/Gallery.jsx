@@ -18,7 +18,7 @@ const Gallery = () => {
             </h2>
             <p className="text-xs lg:text-base font-light mb-[10px] max-w-md">
               Soft, juicy, and perfectly steamed. These dumplings are simple,
-              but full of flavor. Served with a delicious dipping sauce.
+              but full of flavor. Served with a delicious red signature sauce.
             </p>
             <div className="w-fit">
               <Button text="Order Now" href={"/menu"} />
@@ -74,8 +74,9 @@ const Gallery = () => {
                 peri peri dumplings
               </h2>
               <p className="text-xs lg:text-base font-light text-center mb-[10px] px-[10px] lg:px-[30px]">
-                A fusion of spicy peri peri sauce with a bold filling. These dumplings are spicy,
-                bold, and have a unique flavor you won’t find anywhere else.
+                A fusion of spicy peri peri sauce with a bold filling. These
+                dumplings are spicy, bold, and have a unique flavor you won’t
+                find anywhere else.
               </p>
               <Button text="Order Now" href={"/menu"} />
             </div>
@@ -86,8 +87,8 @@ const Gallery = () => {
                 nepali dumplings
               </h2>
               <p className="text-xs lg:text-base font-light text-center mb-[10px] px-[10px] lg:px-[30px]">
-                Inspired by street food from Nepal. They’re spicy, bold, and
-                have a unique flavor you won’t find anywhere else.
+                Flavor twist you did not see comming. Nepali style hits
+                different.
               </p>
               <Button text="Order Now" href={"/menu"} />
             </div>
