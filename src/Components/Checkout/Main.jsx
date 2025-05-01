@@ -103,7 +103,7 @@ const Main = () => {
       toast.warning("Please fix the form errors before submitting");
       return;
     }
-    console.log(form.current)
+    
     emailjs
       .sendForm(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
