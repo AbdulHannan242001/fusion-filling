@@ -6,7 +6,7 @@ import CartItem from "../../globalComponents/CartItem";
 import emailjs from "@emailjs/browser";
 import { toast } from "react-toastify";
 import Button from "../../globalComponents/Button";
-import { TbCash } from "react-icons/tb";
+import { TbCash, TbTransferIn } from "react-icons/tb";
 
 const Main = () => {
   const { cartItems, deliveryFee } = useCart();
@@ -103,7 +103,7 @@ const Main = () => {
       toast.warning("Please fix the form errors before submitting");
       return;
     }
-    
+
     emailjs
       .sendForm(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
@@ -113,7 +113,7 @@ const Main = () => {
       )
       .then(
         () => {
-          toast.success("Order placed successfully!");
+          toast.success("Order placed successfully! We will contact you soon.");
           form.current.reset();
           setErrors({
             user_name: "",
@@ -215,8 +215,8 @@ const Main = () => {
                 name="user_instructions"
                 placeholder="Enter your special instructions here"
                 className={`w-full border ${errors.user_instructions
-                    ? "border-red-500"
-                    : "border-white/40"
+                  ? "border-red-500"
+                  : "border-white/40"
                   } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
               />
               {errors.user_instructions && (
@@ -229,16 +229,17 @@ const Main = () => {
           <p className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
             Payment Method
           </p>
-          <div className="flex flex-col gap-[30px] bg-background p-[10px] shadow-black/50 shadow-lg rounded">
+          <div className="flex flex-col gap-[10px] bg-background p-[10px] shadow-black/50 shadow-lg rounded">
             <div className="p-[10px] rounded-md border border-primary bg-foreground w-fit">
               <p className="flex flex-row items-center gap-[10px] text-sm">
                 {" "}
                 <span>
-                  <TbCash size={20} className="text-primary" />
+                  <TbTransferIn size={20} className="text-primary" />
                 </span>{" "}
-                Cash On Delivery
+                Bank Transfer
               </p>
             </div>
+            <p className="text-xs md:text-sm">Account details will be shared on confirmation</p>
           </div>
         </div>
 

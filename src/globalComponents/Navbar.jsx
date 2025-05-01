@@ -35,10 +35,14 @@ const Navbar = () => {
       </div>
       <div className="flex flex-row justify-between items-center gap-[30px] px-[30px]">
         <div className="md:block hidden h-[100px] w-[100px]">
-          <Image src={logo} alt="logo" width={100} height={100} />
+          <Link href="/" className="h-full w-full cursor-pointer">
+            <Image src={logo} alt="logo" width={100} height={100} />
+          </Link>
         </div>
         <div className="md:hidden block h-[50px] w-[50px]">
-          <Image src={logo} alt="logo" width={50} height={50} />
+          <Link href="/" className="h-full w-full cursor-pointer">
+            <Image src={logo} alt="logo" width={50} height={50} />
+          </Link>
         </div>
         <div className="flex flex-row gap-[30px] justify-center items-center">
           <Link href="/" className="font-jaini text-lg md:text-2xl">

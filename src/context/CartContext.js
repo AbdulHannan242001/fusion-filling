@@ -42,9 +42,9 @@ export const CartProvider = ({ children }) => {
     { locName: "SITE Area", charges: 600 },
     { locName: "New Karachi", charges: 650 },
     { locName: "North Karachi", charges: 700 },
-    { locName: "Clifton", charges: null },
-    { locName: "DHA", charges: null },
-    { locName: "DHA Phases 1–8", charges: null },
+    { locName: "Clifton", charges: 600 },
+    { locName: "DHA", charges: 600 },
+    { locName: "DHA Phases 1–8", charges: 600 },
   ];
 
   const checkOrder = () => {
@@ -55,9 +55,9 @@ export const CartProvider = ({ children }) => {
     // Check lateOrderLoc
     for (const loc of lateOrderLoc) {
       if (location === loc.locName) {
-        if (currentTime < 24) {
+        if (currentTime < 20) {
           orderAllowed = true;
-          fee = loc.charges;
+          fee = loc.charges !== null ? loc.charges : 'Will be shared on confirmation';
         }
         break;
       }
@@ -66,9 +66,9 @@ export const CartProvider = ({ children }) => {
     // Check earlyOrderLoc
     for (const loc of earlyOrderLoc) {
       if (location === loc.locName) {
-        if (currentTime < 20) {
+        if (currentTime < 16) {
           orderAllowed = true;
-          fee = loc.charges;
+          fee = loc.charges !== null ? loc.charges : 'Will be shared on confirmation';
         }
         break;
       }
