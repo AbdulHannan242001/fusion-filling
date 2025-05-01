@@ -103,7 +103,7 @@ const Main = () => {
       toast.warning("Please fix the form errors before submitting");
       return;
     }
-
+    console.log(form.current)
     emailjs
       .sendForm(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
@@ -147,9 +147,8 @@ const Main = () => {
                   type="text"
                   name="user_name"
                   placeholder="Name *"
-                  className={`w-full border ${
-                    errors.user_name ? "border-red-500" : "border-white/40"
-                  } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
+                  className={`w-full border ${errors.user_name ? "border-red-500" : "border-white/40"
+                    } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
                 />
                 {errors.user_name && (
                   <p className="text-red-500 text-xs mt-1">
@@ -164,9 +163,8 @@ const Main = () => {
                   placeholder="03XX-XXXXXXX *"
                   required
                   onChange={handlePhoneChange}
-                  className={`w-full border ${
-                    errors.user_phone ? "border-red-500" : "border-white/40"
-                  } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
+                  className={`w-full border ${errors.user_phone ? "border-red-500" : "border-white/40"
+                    } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
                   maxLength={12}
                   pattern="\d{4}-\d{7}"
                 />
@@ -181,9 +179,8 @@ const Main = () => {
                   type="email"
                   name="user_email"
                   placeholder="Email *"
-                  className={`w-full border ${
-                    errors.user_email ? "border-red-500" : "border-white/40"
-                  } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
+                  className={`w-full border ${errors.user_email ? "border-red-500" : "border-white/40"
+                    } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
                 />
                 {errors.user_email && (
                   <p className="text-red-500 text-xs mt-1">
@@ -198,9 +195,8 @@ const Main = () => {
                 name="user_address"
                 placeholder="House no 00, Street number, Area *"
                 required
-                className={`w-full border ${
-                  errors.user_address ? "border-red-500" : "border-white/40"
-                } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
+                className={`w-full border ${errors.user_address ? "border-red-500" : "border-white/40"
+                  } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
               />
               {errors.user_address && (
                 <p className="text-red-500 text-xs mt-1">
@@ -218,11 +214,10 @@ const Main = () => {
                 type="text"
                 name="user_instructions"
                 placeholder="Enter your special instructions here"
-                className={`w-full border ${
-                  errors.user_instructions
+                className={`w-full border ${errors.user_instructions
                     ? "border-red-500"
                     : "border-white/40"
-                } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
+                  } rounded-md text-gray-400 bg-foreground p-2 ring-0 text-xs md:text-sm`}
               />
               {errors.user_instructions && (
                 <p className="text-red-500 text-xs mt-1">
@@ -274,15 +269,14 @@ const Main = () => {
               </p>
               <p className="text-xs md:text-sm">Rs. {grandTotal}</p>
             </div>
-            <button className="w-full py-2 font-jaini text-primary text-2xl border border-primary hover:bg-primary hover:text-white rounded-md cursor-pointer transition-colors duration-300 ease-in">Place Order</button>
+            <button type="submit" className="w-full py-2 font-jaini text-primary text-2xl border border-primary hover:bg-primary hover:text-white rounded-md cursor-pointer transition-colors duration-300 ease-in">Place Order</button>
           </div>
           <textarea
             name="order_summary"
             defaultValue={cartItems
               .map(
                 (item) =>
-                  `${item.name} x${item.quantity} - Rs.${
-                    item.price * item.quantity
+                  `${item.name} x${item.quantity} - Rs.${item.price * item.quantity
                   }`
               )
               .join("\n")}
