@@ -5,11 +5,10 @@ import { useCart } from "@/context/CartContext";
 import CartItem from "../../globalComponents/CartItem";
 import emailjs from "@emailjs/browser";
 import { toast } from "react-toastify";
-import Button from "../../globalComponents/Button";
-import { TbCash, TbTransferIn } from "react-icons/tb";
+import { TbTransferIn } from "react-icons/tb";
 
 const Main = () => {
-  const { cartItems, deliveryFee } = useCart();
+  const { cartItems, deliveryFee, canOrder } = useCart();
   const form = useRef();
   const [errors, setErrors] = useState({
     user_name: "",
@@ -270,7 +269,12 @@ const Main = () => {
               </p>
               <p className="text-xs md:text-sm">Rs. {grandTotal}</p>
             </div>
-            <button type="submit" className="w-full py-2 font-jaini text-primary text-2xl border border-primary hover:bg-primary hover:text-white rounded-md cursor-pointer transition-colors duration-300 ease-in">Place Order</button>
+            <button type="submit" disabled={!canOrder} className="disabled:opacity-50 disabled:cursor-not-allowed w-full py-2 font-jaini text-primary text-2xl border border-primary hover:bg-primary hover:text-white rounded-md cursor-pointer transition-colors duration-300 ease-in">Place Order</button>
+            {!canOrder && (
+              <p className="text-red-500 text-xs text-center">
+                Sorry, we are not accepting orders from your location at this time.
+              </p>
+            )}
           </div>
           <textarea
             name="order_summary"
