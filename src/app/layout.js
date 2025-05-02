@@ -37,7 +37,7 @@ export const metadata = {
     siteName: "Fusion Fillings",
     images: [
       {
-        url: "/public/assets/bannerHome.jpg", 
+        url: "/public/assets/bannerHome.jpg",
         width: 1200,
         height: 630,
         alt: "Fusion Fillings Momos",
@@ -58,10 +58,13 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://www.fusionfillings.com", 
+    canonical: "https://www.fusionfillings.com",
   },
   viewport: "width=device-width, initial-scale=1.0",
   themeColor: "#eea92a",
+  verification: {
+    google: "SNgeBDgMbAvopoM5Xw_K7gGBV14kv1uho-9D8dIDrYA",
+  },
 };
 
 export default function RootLayout({ children }) {
