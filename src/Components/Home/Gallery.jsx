@@ -10,7 +10,7 @@ import tandooriDumplings from "../../../public/assets/tandooriDumplings.jpeg";
 const Gallery = () => {
   return (
     <main className="flex flex-col lg:flex-row items-center">
-      <div className="w-full lg:w-5/12 h-[50dvh] lg:h-[120dvh] relative">
+      <div className="w-full lg:w-4/12 h-[50dvh] lg:h-[120dvh] relative">
         <div className="absolute inset-0 bg-black/60 z-10 flex">
           <div className="p-[10px] lg:p-[30px] w-full mt-auto">
             <h2 className="text-2xl lg:text-4xl uppercase font-jaini mb-[20px]">
@@ -34,7 +34,7 @@ const Gallery = () => {
           priority
         />
       </div>
-      <div className="w-full lg:w-7/12 flex flex-row  lg:h-[120dvh]">
+      <div className="w-full lg:w-8/12 flex flex-row  lg:h-[120dvh]">
         <div className="flex flex-col lg:flex-row h-auto">
           <div className="lg:w-4/12 flex flex-col-reverse lg:flex-col w-full">
             <div className="w-full h-full flex flex-col items-center justify-center bg-foreground py-[30px] lg:h-[60dvh]">
