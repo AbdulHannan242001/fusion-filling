@@ -33,9 +33,6 @@ const AboutCTA = () => {
             made with heart. Thank you for supporting small businesses and
             choosing homemade over ordinary.
           </p>
-          <div className="w-fit">
-            <Button text={"More"} href={"/about"} />
-          </div>
         </div>
       </div>
     </main>
