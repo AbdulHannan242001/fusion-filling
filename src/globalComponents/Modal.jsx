@@ -85,20 +85,23 @@ const Modal = ({ onClose }) => {
             readOnly
             className="p-[10px] border border-primary rounded-md bg-foreground"
           />
-          <select
-            value={selectedRegion}
-            onChange={handleRegionChange}
-            className="p-[10px] border border-primary rounded-md bg-foreground"
-          >
-            <option value="" disabled>
-              Select a region
-            </option>
-            {regions.map((region, index) => (
-              <option key={index} value={region}>
-                {region}
+          <label className="flex flex-col w-full gap-[5px]">
+            <p className="pl-4"> Select your region:</p>
+            <select
+              value={selectedRegion}
+              onChange={handleRegionChange}
+              className="p-[10px] border border-primary rounded-md bg-foreground"
+            >
+              <option value="" disabled>
+                Select a region
               </option>
-            ))}
-          </select>
+              {regions.map((region, index) => (
+                <option key={index} value={region}>
+                  {region}
+                </option>
+              ))}
+            </select>
+          </label>
           <button
             type="submit"
             className="font-jaini uppercase px-3 py-1 hover:text-white hover:bg-primary border border-primary text-primary rounded-md text-3xl disabled:opacity-50 disabled:cursor-not-allowed"
