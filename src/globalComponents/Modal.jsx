@@ -86,7 +86,7 @@ const Modal = ({ onClose }) => {
             className="p-[10px] border border-primary rounded-md bg-foreground"
           />
           <label className="flex flex-col w-full gap-[5px]">
-            <p className="pl-4"> Select your region:</p>
+            <p className="pl-3"> Select your region:</p>
             <select
               value={selectedRegion}
               onChange={handleRegionChange}
