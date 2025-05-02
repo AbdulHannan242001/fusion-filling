@@ -12,9 +12,12 @@ export const CartProvider = ({ children }) => {
   const [deliveryFee, setDeliveryFee] = useState(0);
 
   const lateOrderLoc = [
-    { locName: "Malir Cantonment", charges: 220 },
+    { locName: "Malir Cant", charges: 220 },
     { locName: "Landhi", charges: 240 },
-    { locName: "Model Colony (Malir)", charges: 240 },
+    { locName: "Model Colony", charges: 240 },
+    { locName: "Malir", charges: 220 },
+    { locName: "Quaidabad", charges: 220 },
+    { locName: "Saadi Town", charges: 280 },
     { locName: "Shah Latif Town", charges: 270 },
     { locName: "Jinnah Avenue", charges: 240 },
     { locName: "Gulzar-e-Hijri", charges: 360 },
@@ -28,6 +31,7 @@ export const CartProvider = ({ children }) => {
     { locName: "Korangi", charges: 450 },
     { locName: "Gulberg", charges: 480 },
     { locName: "Gulshan-e-Iqbal", charges: 540 },
+    { locName: "Gulshan-e-Johar", charges: 350 },
     { locName: "Mehran Town", charges: 480 },
     { locName: "Liaquatabad", charges: 540 },
     { locName: "FB Area", charges: 600 },

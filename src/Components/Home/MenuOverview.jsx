@@ -16,6 +16,14 @@ import { FaStar } from "react-icons/fa";
 import Button from "@/globalComponents/Button";
 
 const MenuOverview = () => {
+  const discount = 10;
+
+  const calcDiscount = (price, discount) => {
+    const discountAmount = (price * discount) / 100;
+    return price + discountAmount;
+  };
+
+
   const Card = ({ media, name, price, description, rating }) => {
     return (
       <div className="h-fit flex flex-col lg:flex-row border justify-center items-center gap-[5px] border-primary py-[20px] px-[10px]">
@@ -32,7 +40,7 @@ const MenuOverview = () => {
           <div className="flex flex-row justify-between items-center">
             <h2 className="text-lg lg:text-2xl font-jaini uppercase">{name}</h2>
             <h2 className="text-lg lg:text-2xl font-jaini uppercase text-primary">
-              RS {price}
+              RS {calcDiscount(price, discount)}
             </h2>
           </div>
           <p className="text-xs lg:text-base font-light">{description}</p>

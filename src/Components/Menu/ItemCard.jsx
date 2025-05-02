@@ -5,7 +5,7 @@ import React, { useState } from "react";
 import { TbShoppingCart } from "react-icons/tb";
 import { useCart } from "@/context/CartContext";
 
-const ItemCard = ({ media, name, price, description, discount }) => {
+const ItemCard = ({ media, name, price, description, discount, portion }) => {
   const { cartItems, addToCart, updateQuantity, setIsCartOpen } = useCart();
   const itemInCart = cartItems.find((item) => item.name === name);
   const [quantity, setQuantity] = useState(
@@ -45,22 +45,25 @@ const ItemCard = ({ media, name, price, description, discount }) => {
       <div className="h-2/5 flex flex-col w-full px-[15px] pb-[15px]">
         {discount > 0 && (
           <div className="flex flex-row items-center justify-end gap-[10px] pt-[10px]">
-            <p className="text-lg md:text-2xl font-jaini uppercase text-gray-300 rounded-full px-[10px] bg-red-500">{discount.toFixed(0)}% off</p>
+            <p className="text-lg md:text-2xl font-jaini uppercase text-gray-300 rounded-full px-[10px] bg-red-500">
+              {discount.toFixed(0)}% off
+            </p>
             <h2 className="text-lg md:text-xl font-mono uppercase text-gray-300 line-through custom-strike-red font-semibold">
               RS {calcDiscount(price, discount)}
             </h2>
           </div>
         )}
-        <div className="flex flex-row items-center justify-between mb-[10px]">
+        <div className="flex flex-row items-center justify-between mb-1">
           <h2 className="text-lg md:text-2xl font-jaini uppercase">{name}</h2>
           <h2 className="text-lg md:text-2xl font-jaini uppercase text-primary">
             RS {price}
           </h2>
         </div>
-        <p className="text-xs md:text-base font-light leading-tight">
+        <p className="text-xs md:text-sm font-light leading-tight">
           {description}
         </p>
         <div className="mt-auto">
+          {portion && <span className="text-xs text-gray-400">Each portion contains 6 pieces *</span>}
           <button
             onClick={handleAddToCart}
             className="cursor-pointer w-full flex flex-row gap-2 items-center justify-center bg-primary hover:bg-primary-dark text-white font-jaini py-[5px] rounded"
