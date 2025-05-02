@@ -7,12 +7,61 @@ import FirstVisitModal from "./FirstVisitModal";
 import { ToastContainer } from "react-toastify";
 
 export const metadata = {
-  title: "Fusion Fillings - Delicious Momos, Home Kitchen",
+  title: "Fusion Fillings | Momos & Home Kitchen in Pakistan",
   description:
-    "Home-based kitchen in Pakistan delivering fresh, flavorful momos.",
+    "Order fresh, flavorful momos from Fusion Fillings, a home-based kitchen in Pakistan. Enjoy delicious, handmade dumplings delivered to you!",
+  keywords: [
+    "momos",
+    "home kitchen",
+    "Pakistan",
+    "Fusion Fillings",
+    "dumplings",
+    "food delivery",
+    "fresh momos",
+  ],
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon" },
+      { url: "/public/assets/favicon_io/android-chrome-192x192.png", type: "image/png", sizes: "192x192" },
+      { url: "/public/assets/favicon_io/android-chrome-512x512.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [
+      { url: "/public/assets/favicon_io/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
+    ],
   },
+  openGraph: {
+    title: "Fusion Fillings | Delicious Momos from a Home Kitchen",
+    description:
+      "Discover Fusion Fillings, a Pakistan-based home kitchen delivering fresh, handmade momos. Order now for a delightful dumpling experience!",
+    url: "https://www.fusionfillings.com",
+    siteName: "Fusion Fillings",
+    images: [
+      {
+        url: "/public/assets/bannerHome.jpg", 
+        width: 1200,
+        height: 630,
+        alt: "Fusion Fillings Momos",
+      },
+    ],
+    locale: "en_PK",
+    type: "website",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  alternates: {
+    canonical: "https://www.fusionfillings.com", 
+  },
+  viewport: "width=device-width, initial-scale=1.0",
+  themeColor: "#eea92a",
 };
 
 export default function RootLayout({ children }) {
