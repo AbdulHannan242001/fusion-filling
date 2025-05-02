@@ -15,9 +15,9 @@ const Testimonials = () => {
           <h3 className="uppercase text-primary font-damion text-2xl md:text-4xl">
             testimonials
           </h3>
-          <h1 className="text-4xl md:text-6xl uppercase tracking-widest font-jaini text-white">
+          <h2 className="text-4xl md:text-6xl uppercase tracking-widest font-jaini text-white">
             Words from customers
-          </h1>
+          </h2>
         </div>
         <Slider />
       </div>

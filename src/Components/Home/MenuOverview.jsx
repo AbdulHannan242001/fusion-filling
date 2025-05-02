@@ -137,18 +137,18 @@ const MenuOverview = () => {
   return (
     <main className="py-[30px] lg:py-[60px] px-[10px] lg:px-[30px] flex flex-col gap-[10px]">
       <div className="w-full justify-center items-center flex flex-col">
-        <h1 className="text-4xl lg:text-8xl font-damion text-primary uppercase">
+        <h2 className="text-4xl lg:text-8xl font-damion text-primary uppercase">
           OUR MENU
-        </h1>
+        </h2>
         <p className="text-3xl lg:text-6xl font-jaini leading-none uppercase tracking-widest">
           Explore the Flavors You Love
         </p>
       </div>
       <div className=" py-[30px] justify-between items-center flex flex-col lg:flex-row gap-[30px] h-full">
         <div className="w-full lg:w-4/12 h-full">
-          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">
+          <h2 className="uppercase font-jaini text-2xl lg:text-4xl">
             steamed dumplings
-          </h1>
+          </h2>
           <div>
             {steamed.map((item, index) => (
               <Card
@@ -172,9 +172,9 @@ const MenuOverview = () => {
           />
         </div>
         <div className="w-full lg:w-4/12 h-full">
-          <h1 className="uppercase font-jaini text-2xl lg:text-4xl">
+          <h2 className="uppercase font-jaini text-2xl lg:text-4xl">
             fried dumplings
-          </h1>
+          </h2>
           <div className="">
             {fried.map((item, index) => (
               <Card

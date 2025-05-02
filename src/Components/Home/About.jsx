@@ -20,9 +20,9 @@ const About = () => {
             className="mt-0 lg:-mt-[80px] width-auto height-auto"
           />
           <div className="flex flex-col pt-0 lg:pt-[20px] gap-0 lg:gap-[20px]">
-            <h1 className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
+            <h2 className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
               Authentic Taste
-            </h1>
+            </h2>
             <p className="text-xs lg:text-base leading-normal max-w-[440px] font-light">
               We stay true to original recipes, so every dumpling tastes just
               like it should — rich, flavorful, and satisfying. We believe in
@@ -39,9 +39,9 @@ const About = () => {
             className="mt-0 lg:-mt-[80px] width-auto height-auto"
           />
           <div className="flex flex-col pt-0 lg:pt-[20px] gap-0 lg:gap-[20px]">
-            <h1 className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
+            <h2 className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
               Premium ingredients
-            </h1>
+            </h2>
             <p className="text-xs lg:text-base leading-normal max-w-[440px] font-light">
               From fresh vegetables to high-quality meats and spices, we never
               compromise on what goes inside our food. You can taste the quality
@@ -58,9 +58,9 @@ const About = () => {
             className="mt-0 lg:-mt-[80px] width-auto height-auto"
           />
           <div className="flex flex-col pt-0 lg:pt-[20px] gap-0 lg:gap-[20px]">
-            <h1 className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
+            <h2 className="text-2xl lg:text-4xl font-jaini text-primary uppercase">
               creative menu
-            </h1>
+            </h2>
             <p className="text-xs lg:text-base leading-normal max-w-[440px] font-light">
               Tired of the same old flavors? Our chefs love experimenting!
               That’s why we offer a wide range — from cheesy to tandoori, from

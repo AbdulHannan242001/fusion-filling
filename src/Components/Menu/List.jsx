@@ -171,9 +171,9 @@ const List = () => {
         Craving something delicious? Try one of our favorites!
       </h2>
       <div className="flex flex-col gap-[10px]">
-        <h1 className="uppercase font-jaini text-2xl md:text-4xl">
+        <h2 className="uppercase font-jaini text-2xl md:text-4xl">
           steamed dumplings
-        </h1>
+        </h2>
         <div className="flex flex-row flex-wrap lg:justify-start justify-between gap-y-[30px] lg:gap-x-[30px] xl:gap-x-[40px]">
           {steamed.map((item, index) => (
             <ItemCard
@@ -188,9 +188,9 @@ const List = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[10px]">
-        <h1 className="uppercase font-jaini text-2xl md:text-4xl">
+        <h2 className="uppercase font-jaini text-2xl md:text-4xl">
           fried dumplings
-        </h1>
+        </h2>
         <div className="flex flex-row flex-wrap lg:justify-start justify-between gap-y-[30px] lg:gap-x-[30px] xl:gap-x-[40px]">
           {fried.map((item, index) => (
             <ItemCard
@@ -205,9 +205,9 @@ const List = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[10px]">
-        <h1 className="uppercase font-jaini text-2xl md:text-4xl">
+        <h2 className="uppercase font-jaini text-2xl md:text-4xl">
           Box of flavors
-        </h1>
+        </h2>
         <div className="flex flex-row flex-wrap lg:justify-start justify-between gap-y-[30px] lg:gap-x-[30px] xl:gap-x-[40px]">
           {box.map((item, index) => (
             <ItemCard
@@ -222,7 +222,7 @@ const List = () => {
         </div>
       </div>
       <div className="flex flex-col gap-[10px]">
-        <h1 className="uppercase font-jaini text-2xl md:text-4xl">Dip Sauce</h1>
+        <h2 className="uppercase font-jaini text-2xl md:text-4xl">Dip Sauce</h2>
         <div className="flex flex-row flex-wrap lg:justify-start justify-between gap-y-[30px] lg:gap-x-[30px] xl:gap-x-[40px]">
           {dipSauce.map((item, index) => (
             <ItemCard
