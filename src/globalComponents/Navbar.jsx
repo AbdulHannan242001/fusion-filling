@@ -51,7 +51,6 @@ const Navbar = () => {
           <Link href="/menu" className="font-jaini text-lg md:text-2xl">
             Menu
           </Link>
-          {/* <Link href="/about" className="font-jaini text-lg md:text-2xl">About</Link> */}
           <button
             onClick={() => setIsCartOpen(true)}
             className="cursor-pointer relative"
