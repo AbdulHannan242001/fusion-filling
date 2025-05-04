@@ -9,9 +9,12 @@ const Modal = ({ onClose }) => {
   const { setLocation, checkOrder, canOrder } = useCart();
   const [selectedRegion, setSelectedRegion] = useState("");
   const regions = [
-    "Malir Cantonment",
+    "Malir Cant",
     "Landhi",
-    "Model Colony (Malir)",
+    "Model Colony",
+    "Malir",
+    "Quaidabad",
+    "Saadi Town",
     "Shah Latif Town",
     "Jinnah Avenue",
     "Gulzar-e-Hijri",
@@ -22,6 +25,7 @@ const Modal = ({ onClose }) => {
     "Korangi",
     "Gulberg",
     "Gulshan-e-Iqbal",
+    "Gulshan-e-Johar",
     "Mehran Town",
     "Liaquatabad",
     "FB Area",
