@@ -5,6 +5,7 @@ import Cart from "@/globalComponents/Cart";
 import { CartProvider } from "@/context/CartContext";
 import FirstVisitModal from "./FirstVisitModal";
 import { ToastContainer } from "react-toastify";
+import Head from "next/head";
 
 export const metadata = {
   title: "Fusion Fillings | Momos & Home Kitchen in Pakistan",
@@ -22,11 +23,11 @@ export const metadata = {
   icons: {
     icon: [
       { url: "/favicon.ico", type: "image/x-icon" },
-      { url: "/public/assets/favicon_io/android-chrome-192x192.png", type: "image/png", sizes: "192x192" },
-      { url: "/public/assets/favicon_io/android-chrome-512x512.png", type: "image/png", sizes: "512x512" },
+      { url: "/assets/favicon_io/android-chrome-192x192.png", type: "image/png", sizes: "192x192" },
+      { url: "/assets/favicon_io/android-chrome-512x512.png", type: "image/png", sizes: "512x512" },
     ],
     apple: [
-      { url: "/public/assets/favicon_io/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
+      { url: "/assets/favicon_io/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
     ],
   },
   openGraph: {
@@ -37,7 +38,7 @@ export const metadata = {
     siteName: "Fusion Fillings",
     images: [
       {
-        url: "/public/assets/bannerHome.jpg",
+        url: "/assets/bannerHome.jpg",
         width: 1200,
         height: 630,
         alt: "Fusion Fillings Momos",
@@ -70,6 +71,23 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <Head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Fusion Fillings",
+              url: "https://www.fusionfillings.com",
+              logo: "https://www.fusionfillings.com/assets/favicon_io/android-chrome-512x512.png",
+              sameAs: [
+                "https://www.instagram.com/fusionfillings"
+              ]
+            }),
+          }}
+        />
+      </Head>
       <body className="antialiased">
         <ToastContainer
           position="top-right"
