@@ -10,7 +10,7 @@ import Head from "next/head";
 export const metadata = {
   title: "Fusion Fillings | Momos & Home Kitchen in Pakistan",
   description:
-    "Order fresh, flavorful momos from Fusion Fillings, a home-based kitchen in Pakistan. Enjoy delicious, handmade dumplings delivered to you!",
+    "Discover Fusion Fillings, a Pakistan-based home kitchen delivering fresh, handmade momos. Order now for a delightful dumpling experience!",
   keywords: [
     "momos",
     "home kitchen",
