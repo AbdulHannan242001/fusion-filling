@@ -38,9 +38,9 @@ export const metadata = {
     siteName: "Fusion Fillings",
     images: [
       {
-        url: "/assets/bannerHome.jpg",
-        width: 1200,
-        height: 630,
+        url: "/assets/favicon_io/android-chrome-192x192.png",
+        width: 192,
+        height: 192,
         alt: "Fusion Fillings Momos",
       },
     ],
