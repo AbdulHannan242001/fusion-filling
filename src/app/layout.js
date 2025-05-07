@@ -5,7 +5,6 @@ import Cart from "@/globalComponents/Cart";
 import { CartProvider } from "@/context/CartContext";
 import FirstVisitModal from "./FirstVisitModal";
 import { ToastContainer } from "react-toastify";
-import Head from "next/head";
 
 export const metadata = {
   title: "Fusion Fillings | Momos & Home Kitchen in Pakistan",
@@ -71,7 +70,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <Head>
+      <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -87,7 +86,7 @@ export default function RootLayout({ children }) {
             }),
           }}
         />
-      </Head>
+      </head>
       <body className="antialiased">
         <ToastContainer
           position="top-right"
