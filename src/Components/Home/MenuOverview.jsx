@@ -16,7 +16,7 @@ import { FaStar } from "react-icons/fa";
 import Button from "@/globalComponents/Button";
 
 const MenuOverview = () => {
-  const discount = 10;
+  const discount = 0;
 
   const calcDiscount = (price, discount) => {
     const discountAmount = (price * discount) / 100;
