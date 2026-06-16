@@ -137,7 +137,7 @@ const List = () => {
       media: box9,
       name: "9 piece dumplings",
       price: 870,
-      discountPerc: 15,
+      discountPerc: 0,
       protion:false,
       description:
         "Taste the rainbow of flavours. The ultimate dumpling adventure, all your cravings in one box. (Flavours customization available)",
@@ -146,7 +146,7 @@ const List = () => {
       media: box12,
       name: "12 piece dumplings",
       price: 1200,
-      discountPerc: 15,
+      discountPerc: 0,
       protion:false,
       description:
         "Taste the rainbow of flavours. The ultimate dumpling adventure, all your cravings in one box. (Flavours customization available)",
