@@ -52,17 +52,14 @@ export const CartProvider = ({ children }) => {
   ];
 
   const checkOrder = () => {
-    const currentTime = new Date().getHours();
     let orderAllowed = false;
     let fee = 0;
 
     // Check lateOrderLoc
     for (const loc of lateOrderLoc) {
       if (location === loc.locName) {
-        if (currentTime < 20) {
-          orderAllowed = true;
-          fee = loc.charges !== null ? loc.charges : 'Will be shared on confirmation';
-        }
+        orderAllowed = true;
+        fee = loc.charges !== null ? loc.charges : 'Will be shared on confirmation';
         break;
       }
     }
@@ -70,10 +67,8 @@ export const CartProvider = ({ children }) => {
     // Check earlyOrderLoc
     for (const loc of earlyOrderLoc) {
       if (location === loc.locName) {
-        if (currentTime < 16) {
-          orderAllowed = true;
-          fee = loc.charges !== null ? loc.charges : 'Will be shared on confirmation';
-        }
+        orderAllowed = true;
+        fee = loc.charges !== null ? loc.charges : 'Will be shared on confirmation';
         break;
       }
     }
